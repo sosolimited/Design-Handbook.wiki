@@ -15,4 +15,4 @@ This lesson focuses on designing with grid systems. We will cover terminology, t
 Designers need to take special considerations when designing for screen-based media. This lesson is full of great tools and references for creating pixel-perfect, typographically-excellent designs while improving your process and efficiency. 
 
 ## About this wiki
-The Soso Design Handbook was created by [Sosolimited](http://sosolimited.com/). Contact info@sosolimited.com with questions or comments.
+The SOSO Design Handbook was created by [Sosolimited](http://sosolimited.com/). Contact info@sosolimited.com with questions or comments.
