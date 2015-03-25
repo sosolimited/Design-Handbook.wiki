@@ -1,0 +1,162 @@
+This lesson on typography aims to establish a shared language and base of knowledge about typography so that designers and developers can effectively understand, communicate about, and implement excellent typography in their work. We will cover terminology, typeface selection, layout, and guidelines for using type with a particular focus on screen-based media. 
+
+> **Contents**  
+> [What is typography](#what-is-typography)  
+> [Type terminology](#type-terminology)  
+> [Choosing a typeface](#choosing-a-typeface)  
+> [Type classification](#type-classification)  
+> [Combining typefaces](#combining-typefaces)  
+> [Hierarchy](#hierarchy)  
+> [Typographic detail](#typographic-detail)  
+> [Going further](#going-further)  
+
+
+# What is typography? 
+In this guide, we define typography as the art and technique of arranging type. Typography has the power to establish the tone and character of a composition, control legibility, set pacing, and make content accessible to the reader. Typography is the decisions we make when choosing a font, setting the margins, and bolding the headlines of a term paper. But good typography goes much further, considering everything from the layout of a composition to the number of words in a line of text to the spaces between individual letters. Its foundations, rules, and terminology are rooted in a history of printed matter, but the principles of typography have evolved alongside of technology to include considerations particularly for the screen. 
+
+> [Typotheque: What is Typography?](https://www.typotheque.com/articles/what_is_typography)  
+> ![ARTICLE](https://github.com/sosolimited/Design-Handbook/blob/master/images/tag_article.png)  
+> Typeface designer Peter Bil’ak offers an insightful definition of typography with a dash of history. 
+
+# Type terminology
+It’s important to learn the language and terminology of typography in order to effectively communicate with designers. 
+
+> [Playtype’s Typographer’s Glossary](https://playtype.com/about/typefaces/glossary)  
+> ![REFERENCE](https://github.com/sosolimited/Design-Handbook/blob/master/images/tag_reference.png)  
+> The Typographer’s Glossary from the Playtype type foundry is an illustrated glossary of typography terminology from letterform anatomy to typesetting vocabulary. A type foundry is a company that designs and distributes typefaces.
+
+> [Fontshop's Glossary](https://www.fontshop.com/glossary)  
+> ![REFERENCE](https://github.com/sosolimited/Design-Handbook/blob/master/images/tag_reference.png)  
+> Fontshop has created an alphabetical glossary of type terms with a bit more practical knowledge of screen-based typography included.
+
+# Choosing a typeface  
+There are a lot of typefaces available on the interwebs, some free and some expensive, some good and some not-so-good. When choosing a quality font, look for consistency (unified design of characters), readability (typeface is legible at various sizes), and versatility (are there enough weights and styles for how you intend to use it).
+
+Here’s a curated collection of some of the better free fonts on Google, as well as a list of Soso’s favorite type foundries.
+
+> [Better Google Fonts ](http://somadesign.ca/demos/better-google-fonts/)   
+> ![REFERENCE](https://github.com/sosolimited/Design-Handbook/blob/master/images/tag_reference.png)    
+> A curated list of 91 free Google web fonts that have multiple weights and styles within their families. These typefaces are generally more versatile and well-designed for body copy than some of the single-weight display faces available.
+ 
+> [Beautiful Web Type](http://hellohappy.org/beautiful-web-type/)  
+> ![WEBSITE](https://github.com/sosolimited/Design-Handbook/blob/master/images/tag_website.png)  
+> A well-designed typographic specimen of some of the best free Google fonts. See them in action and click on any text to link to its page on Google fonts.
+
+> [SOSO Typography on Dropmark](http://drp.mk/Q5V7)  
+> ![COLLECTION](https://github.com/sosolimited/Design-Handbook/blob/master/images/tag_collection.png)  
+> A collection of Sosolimited’s favorite type foundries and distributors, all in one place. 
+
+> [WhatFont Chrome Web Extension](https://chrome.google.com/webstore/detail/whatfont/jabopobgcpjmedljpbcaablpmlmfcogm)  
+> ![TOOL](https://github.com/sosolimited/Design-Handbook/blob/master/images/tag_tool.png)  
+> This Chrome extension instantly detects the web font in use wherever you hover your mouse. Install it, restart your browser, then check out a few of your favorite websites to see what fonts they’re using.
+
+> _Extra Credit:_ [What's The Difference Between A Font And A Typeface?](http://www.fastcodesign.com/3028971/whats-the-difference-between-a-font-and-a-typeface)  
+> ![ARTICLE](https://github.com/sosolimited/Design-Handbook/blob/master/images/tag_article.png)  
+> This little article describes the distinction between the terms ‘typeface’ and ‘font’ if you want to get real technical with your terminology.
+
+# Typeface classification   
+Designers classify typefaces in different ways, but there are generally 3 main categories that all faces can fit into or span: serif, sans-serif, and display. Display typefaces have less concern for readability and more potential for using type in an artistic manner. A display typeface is particularly suited for use at large sizes. 
+
+![Font Families](https://github.com/sosolimited/Design-Handbook/blob/master/images/fontfamilies.gif)
+
+We then further break down serif and sans-serif typefaces into classifications that are rooted in the history of typeface design:
+
+![Humanist Serif Typefaces](https://github.com/sosolimited/Design-Handbook/blob/master/images/classification_oldstyle.gif)
+**Humanist** letterforms are closely connected to calligraphy and the movement of the hand.
+
+![Transitional Serif Typefaces](https://github.com/sosolimited/Design-Handbook/blob/master/images/classification_transserif.gif)
+**Transitional** typefaces have sharper serifs and a more vertical axis than humanist letters.
+
+![Modern Serif Typefaces](https://github.com/sosolimited/Design-Handbook/blob/master/images/classification_modern.gif)
+**Modern** typefaces have thin, rectangular serifs and sharp contrast between thick and thin strokes.
+
+![Slab Serif Typefaces](https://github.com/sosolimited/Design-Handbook/blob/master/images/classification_slab.gif)
+**Slab serif** typefaces are bold and decorative, introduced in the 19th century for use in advertising. Also referred to as Egyptian, these heavy, blocky typefaces don’t actually have anything to do with Egypt (interest in Egypt was just trendy at the time).
+
+![Humanist Sans Typefaces](https://github.com/sosolimited/Design-Handbook/blob/master/images/classification_humsans.gif)
+**Humanist sans-serif** typefaces, common in the 20th century, have humanist characteristics like lilting counters, titled stress and calligraphic variations in line weight.
+
+![Transitional Sans Typefaces](https://github.com/sosolimited/Design-Handbook/blob/master/images/classification_transsans.gif)
+**Transitional sans-serif** typefaces, like Helvetica, have a uniform, upright character and are also referred to as anonymous sans-serif.
+
+![Geometric Sans Typefaces](https://github.com/sosolimited/Design-Handbook/blob/master/images/classification_geosans.gif)
+**Geometric sans-serif** types are based on geometric forms, like perfect circles and triangular joins.
+
+> [The History of Typography](https://www.youtube.com/watch?v=wOgIkxAfJsk)    
+> ![VIDEO](https://github.com/sosolimited/Design-Handbook/blob/master/images/tag_video.png)   
+> A playful, 5-minute overview of type history and classification.
+
+# Combining typefaces 
+Have you ever wondered how a designer chooses two typefaces that will work together well in a composition? It isn’t an exact science, but there are some guidelines that can help you learn to pair typefaces. Douglas Bonneville of Smashing Magazine suggests these strategies:
+
+* Combine a sans-serif with a serif
+* Avoid similar classifications
+* Assign distinct roles
+* Contrast font weights
+* Create variation in typographic color
+* Don’t mix moods
+* Contrast distinct with neutral
+* Avoid combinations that are too disparate
+* Keep it simple — try just two typefaces
+* Use different point sizes
+
+> [Best Practices of Combining Typefaces](http://www.smashingmagazine.com/2010/11/04/best-practices-of-combining-typefaces/)  
+> ![ARTICLE](https://github.com/sosolimited/Design-Handbook/blob/master/images/tag_article.png)  
+> Read Bonneville’s article and check out his examples of typeface pairings that work and that don’t work. 
+
+> [Type Connection](http://www.typeconnection.com/)  
+> ![GAME](https://github.com/sosolimited/Design-Handbook/blob/master/images/tag_game.png)  
+> Designed by Aura Seltzer, Type Connection teaches you strategies for pairing typefaces through an game where you match up type pairs and send them on dates. The game features workhorse typefaces and portrays each as a character searching for love. 
+
+# Hierarchy
+Typographic hierarchy establishes an order of importance within the text, emphasizing some elements while understating others. It helps guide the reader’s eye to where a section begins and ends, whilst enabling the user to isolate certain information based on the consistent use of style throughout a body of text. Each level of the hierarchy is signaled by one or more visual cues, applied consistently throughout the text. The following cues can be employed to create effective visual hierarchies:
+
+**Spatial**  
+Indents  
+Line spacing  
+Placement  
+Alignment (left, right, center, justified)  
+
+**Graphic**  
+Size  
+Style (bold, italics, small caps...)  
+Color  
+Typeface  
+
+As a general rule, try to employ no more than 3 cues to distinguish each level in the hierarchy. Some redundancy is helpful, but exercising restraint can help you create a more cohesive design.
+
+
+> [Understanding Typographic Hierarchy](http://webdesign.tutsplus.com/articles/understanding-typographic-hierarchy--webdesign-11636) by Jeremy Loyd  
+> ![ARTICLE](https://github.com/sosolimited/Design-Handbook/blob/master/images/tag_article.png)   
+> An illustrated explanation of how to apply basic visual cues to create hierarchy.
+
+> [Typographic Hierarchy Examples](https://www.pinterest.com/jlittman/typographic-hierarchy/)   
+> ![COLLECTION](https://github.com/sosolimited/Design-Handbook/blob/master/images/tag_collection.png)  
+> This pinterest board contains some excellent examples of typographic hierarchy. 
+
+# Typographic detail
+Here are a few guidelines to help you achieve beautifully nuanced and legible typography.
+
+* **One space to rule them all.** Use only one space between sentences, not two. Whoever taught you that is wrong.
+* **Optimize your column widths.** If a line of text is set too wide, the reader’s eye has trouble focusing and continuing on to the correct line. If a line is too narrow, the reader’s eye has to travel back and forth too often, breaking the reader’s rhythm. The generally-accepted optimal line length for body text is 50-75 characters per line.
+* **Get a good rag.** When left-justifying text, the lines end at different points along the right side of the column of text. A good rag goes in and out from line to line in small increments. and does not create shapes or chunks of white space. A rag can be finessed by reworking line breaks or finding a better column width for your type size.
+* **Watch for widows.** A widow is a lone word that appears on its own line at the end of a paragraph or column. Widows interrupt the reader’s eye, affect the shape of blocks of text, and decrease readability. In print, designers make lots of minor adjustments to the tracking and rag to fix them. On screen, you may have less control: fix them by forcing a line break in a heading or reworking the copy. 
+* **Know your punctuation.** Use the hyphen, m-dash, and n-dash glyphs when appropriate. Change straight quotes to curved quotes in all instances (except for _inch_ or _foot_ marks).
+* **Increase tracking for type set in all caps.** Adding a little more space between the letters makes all caps text much easier to read.
+
+> _Extra Credit:_ [Style Manual](http://stylemanual.org/)    
+> ![REFERENCE](https://github.com/sosolimited/Design-Handbook/blob/master/images/tag_reference.png)  
+> It is often the typographer's responsibility to make sure that the text itself is up to snuff, with consistent punctuation, spacing, etc. The Style Manual distills rules for punctuation from various sources. Check out the section on dashes to learn the right way to use hyphens, em-dashes, and en-dashes. 
+
+# Going further
+Here are a few recommended books and resources to check out if you’d like to continue learning about typography. 
+
+[The Elements of Typographic Style](http://www.amazon.com/The-Elements-Typographic-Style-Anniversary/dp/0881792128/ref=pd_sim_b_3?ie=UTF8&refRID=027K2D9WYEXDNBERR392) by Robert Bringhurst  
+[A Type Primer](http://www.amazon.com/A-Type-Primer-2nd-Edition/dp/0205066445/ref=pd_sim_b_13?ie=UTF8&refRID=01KRSBABE8YR0HNKPACW) by John Kane  
+[Thinking With Type](http://www.amazon.com/Thinking-Type-2nd-revised-expanded/dp/1568989695) by Ellen Lupton  
+[Type Basics](http://www.thinkingwithtype.com/misc/Type_Basics.pdf) (pdf presentation created by Ellen Lupton)  
+[Hack Design Lessons on Typography](https://hackdesign.org/lessons/#typography) (free self-paced lessons)
+
+***    
+
+Well done! You have completed the lesson. Continue on to **[Lesson 02: Grid Systems](https://github.com/jackielittman/Design-Handbook/wiki/Grid-Systems).**
