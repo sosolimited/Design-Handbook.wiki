@@ -159,4 +159,4 @@ Here are a few recommended books and resources to check out if you’d like to c
 
 ***    
 
-Well done! You have completed the lesson. Continue on to **[Lesson 02: Grid Systems](https://github.com/jackielittman/Design-Handbook/wiki/Grid-Systems).**
+Well done! You have completed the lesson. Continue on to **[Lesson 02: Grid Systems](https://github.com/sosolimited/Design-Handbook/wiki/Grid-Systems).**
