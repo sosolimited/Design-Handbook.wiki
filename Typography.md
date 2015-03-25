@@ -62,25 +62,25 @@ Designers classify typefaces in different ways, but there are generally 3 main c
 We then further break down serif and sans-serif typefaces into classifications that are rooted in the history of typeface design:
 
 ![Humanist Serif Typefaces](https://github.com/sosolimited/Design-Handbook/blob/master/images/classification_oldstyle.gif)
-**Humanist** letterforms are closely connected to calligraphy and the movement of the hand.
+**Humanist** letterforms are closely connected to classical calligraphy and the movement of the hand. These typefaces were originally created during the Renaissance period (15th & 16th centuries) and are often used as body copy.
 
 ![Transitional Serif Typefaces](https://github.com/sosolimited/Design-Handbook/blob/master/images/classification_transserif.gif)
-**Transitional** typefaces have sharper serifs and a more vertical axis than humanist letters.
+**Transitional** typefaces have sharper serifs and a more vertical axis than humanist letters. More refined than their predecessors, these typefaces were first created in the late 17th and 18th centuries.
 
 ![Modern Serif Typefaces](https://github.com/sosolimited/Design-Handbook/blob/master/images/classification_modern.gif)
-**Modern** typefaces have thin, rectangular serifs and sharp contrast between thick and thin strokes.
+**Modern** or Didone typefaces have thin, rectangular serifs and sharp contrast between thick and thin strokes. First appearing in the late 18th century, Didones work best at large sizes, such as display type and titles. These highly stylized letterforms are often associated with the fashion industry.
 
 ![Slab Serif Typefaces](https://github.com/sosolimited/Design-Handbook/blob/master/images/classification_slab.gif)
-**Slab serif** typefaces are bold and decorative, introduced in the 19th century for use in advertising. Also referred to as Egyptian, these heavy, blocky typefaces don’t actually have anything to do with Egypt (interest in Egypt was just trendy at the time).
+**Slab serif** typefaces are bold and decorative, introduced in the 19th century for use in advertising. Also referred to as Egyptian, these heavy, blocky typefaces don’t actually have anything to do with Egypt (interest in Egypt was just trendy at the time). The original slab serif types were designed to grab attention at large display sizes, but modern slabs like H&FJ's Archer can be used to set body text. Also, almost every typewriter face is a slab serif.
 
 ![Humanist Sans Typefaces](https://github.com/sosolimited/Design-Handbook/blob/master/images/classification_humsans.gif)
-**Humanist sans-serif** typefaces, common in the 20th century, have humanist characteristics like lilting counters, titled stress and calligraphic variations in line weight.
+**Humanist sans-serif** typefaces, common in the 20th century, have humanist characteristics like lilting counters, titled stress and calligraphic variations in line weight. They have a friendlier, less-mechanical feel than other sans-serif faces. They are among the most legible of the sans faces for setting body copy.
 
 ![Transitional Sans Typefaces](https://github.com/sosolimited/Design-Handbook/blob/master/images/classification_transsans.gif)
-**Transitional sans-serif** typefaces, like Helvetica, have a uniform, upright character and are also referred to as anonymous sans-serif.
+**Transitional sans-serif** typefaces have a uniform, upright character. Created with an emphasis on simplicity and neutrality, these faces were the favorite choice of the Swiss Modernist designers in the 1950s and 60s. One of the most popular typefaces of the 20th century, the typeface Helvetica became a hallmark of the International Typographic Style. 
 
 ![Geometric Sans Typefaces](https://github.com/sosolimited/Design-Handbook/blob/master/images/classification_geosans.gif)
-**Geometric sans-serif** types are based on geometric forms, like perfect circles and triangular joins.
+**Geometric sans-serif** types, are based on geometric forms, like perfect circles and triangular joins. Emerging in Germany in the mid-1920s, the geometric sans was closely linked to architectural and industrial design ideas of the age, specifically the German art school Bauhaus. The starkness of these faces makes them great for headings, but lack of stroke contrast makes them less legible at small sizes. 
 
 > [The History of Typography](https://www.youtube.com/watch?v=wOgIkxAfJsk)    
 > ![VIDEO](https://github.com/sosolimited/Design-Handbook/blob/master/images/tag_video.png)   
