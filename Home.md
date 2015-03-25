@@ -1,6 +1,6 @@
 # Welcome to the SOSO Design Handbook wiki!
 
-In this repository you'll find Sosolimited's design primer, created especially for developers and those with minimal design training. These lessons aim to establish a shared language and base of knowledge about design so that designers and developers can effectively understand, communicate about, and implement excellent designs. We will cover many foundational design principles with a particular focus on how to apply them to screen-based media.
+These lessons aim to establish a shared language and base of knowledge about design so that designers and developers can effectively understand, communicate about, and implement excellent designs together. We will cover many foundational design principles with a particular focus on how to apply them to screen-based media.
 
 These lessons rely on resources that others have written, curated, programmed, and released to the world. Follow the links in sequence to build a strong foundational knowledge of design, or refer to specific links when you need a refresher.
 
