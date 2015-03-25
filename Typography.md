@@ -55,11 +55,13 @@ Here’s a curated collection of some of the better free fonts on Google, as wel
 > This little article describes the distinction between the terms ‘typeface’ and ‘font’ if you want to get real technical with your terminology.
 
 # Typeface classification   
-Designers classify typefaces in different ways, but there are generally 3 main categories that all faces can fit into or span: serif, sans-serif, and display. Display typefaces have less concern for readability and more potential for using type in an artistic manner. A display typeface is particularly suited for use at large sizes. 
+Designers classify typefaces in different ways, but there are generally 3 main categories that all faces can fit into or span: serif, sans-serif, and display. 
+
+Display typefaces have less concern for readability and more potential for using type in an artistic manner. A display typeface is best-suited for use at large sizes. Some display styles include Blackletter (a script used throughout Western Europe from the 12th to 17th century), "handwritten" (mimics script or handwriting), Western (think wanted posters), and oh-so-many more.
 
 ![Font Families](https://github.com/sosolimited/Design-Handbook/blob/master/images/fontfamilies.gif)
 
-We then further break down serif and sans-serif typefaces into classifications that are rooted in the history of typeface design:
+We further break down serif and sans-serif typefaces into classifications that are rooted in the history of typeface design:
 
 ![Humanist Serif Typefaces](https://github.com/sosolimited/Design-Handbook/blob/master/images/classification_oldstyle.gif)
 **Humanist** letterforms are closely connected to classical calligraphy and the movement of the hand. These typefaces were originally created during the Renaissance period (15th & 16th centuries) and are often used as body copy.
