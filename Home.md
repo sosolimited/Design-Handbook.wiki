@@ -1,8 +1,8 @@
 # Welcome to the SOSO Design Handbook wiki!
 
-These lessons aim to establish a shared language and base of knowledge about design so that designers and developers can effectively understand, communicate about, and implement excellent designs together. We will cover many foundational design principles with a particular focus on how to apply them to screen-based media.
+The Design Handbook aims to establish a shared language and base of knowledge about design so that designers and developers can effectively understand, communicate about, and implement excellent designs together. We will cover many foundational design principles with a particular focus on how to apply them to screen-based media.
 
-These lessons rely on resources that others have written, curated, programmed, and released to the world. Follow the links in sequence to build a strong foundational knowledge of design, or refer to specific links when you need a refresher.
+The lessons rely on resources that others have written, curated, programmed, and released to the world. Follow the links in sequence to build a strong foundational knowledge of design, or refer to specific links when you need a refresher.
 
 ## Lessons
 **[01. Typography](https://github.com/sosolimited/Design-Handbook/wiki/Typography)**  
