@@ -5,10 +5,10 @@ In this repository you'll find Sosolimited's design primer, created especially f
 These lessons rely on resources that others have written, curated, programmed, and released to the world. Follow the links in sequence to build a strong foundational knowledge of design, or refer to specific links when you need a refresher.
 
 ## Lessons
-**[01. Typography](https://github.com/jackielittman/Design-Handbook/wiki/Typography)**  
+**[01. Typography](https://github.com/sosolimited/Design-Handbook/wiki/Typography)**  
 Learn the basics of typography with a particular emphasis on working with text on screen. We will cover type terminology, choosing and using typefaces, hierarchical layouts, and more.  
 
-**[02. Grid Systems](https://github.com/jackielittman/Design-Handbook/wiki/Grid-Systems)**  
+**[02. Grid Systems](https://github.com/sosolimited/Design-Handbook/wiki/Grid-Systems)**  
 This lesson focuses on designing with grid systems. We will cover terminology, types of grids, best practices for designing grid systems, the mathematical underpinnings of grids, and some practical tools to help you implement them in your work.
 
 **03. Design for Screens** _(coming soon)_   
