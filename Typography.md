@@ -21,11 +21,11 @@ In this guide, we define typography as the art and technique of arranging type. 
 # Type terminology
 It’s important to learn the language and terminology of typography in order to effectively communicate with designers. 
 
-> [Playtype’s Typographer’s Glossary](https://playtype.com/about/typefaces/glossary)  
+> [Playtype’s Typographer’s Glossary](https://playtype.com/about/typefaces/glossary){:target="_blank"}  
 > ![REFERENCE](https://github.com/sosolimited/Design-Handbook/blob/master/images/tag_reference.png)  
 > The Typographer’s Glossary from the Playtype type foundry is an illustrated glossary of typography terminology from letterform anatomy to typesetting vocabulary. A type foundry is a company that designs and distributes typefaces.
 
-> [Fontshop's Glossary](https://www.fontshop.com/glossary)  
+> [Fontshop's Glossary](https://www.fontshop.com/glossary){:target="_blank"}  
 > ![REFERENCE](https://github.com/sosolimited/Design-Handbook/blob/master/images/tag_reference.png)  
 > Fontshop has created an alphabetical glossary of type terms with a bit more practical knowledge of screen-based typography included.
 
@@ -34,15 +34,15 @@ There are a lot of typefaces available on the interwebs, some free and some expe
 
 Here’s a curated collection of some of the better free fonts on Google, as well as a list of Soso’s favorite type foundries.
 
-> [Better Google Fonts ](http://somadesign.ca/demos/better-google-fonts/)   
+> [Better Google Fonts ](http://somadesign.ca/demos/better-google-fonts/){:target="_blank"}   
 > ![REFERENCE](https://github.com/sosolimited/Design-Handbook/blob/master/images/tag_reference.png)    
 > A curated list of 91 free Google web fonts that have multiple weights and styles within their families. These typefaces are generally more versatile and well-designed for body copy than some of the single-weight display faces available.
  
-> [Beautiful Web Type](http://hellohappy.org/beautiful-web-type/)  
+> [Beautiful Web Type](http://hellohappy.org/beautiful-web-type/){:target="_blank"}  
 > ![WEBSITE](https://github.com/sosolimited/Design-Handbook/blob/master/images/tag_website.png)  
 > A well-designed typographic specimen of some of the best free Google fonts. See them in action and click on any text to link to its page on Google fonts.
 
-> [SOSO Typography on Dropmark](http://drp.mk/Q5V7)  
+> [SOSO Typography on Dropmark](http://drp.mk/Q5V7){:target="_blank"}  
 > ![COLLECTION](https://github.com/sosolimited/Design-Handbook/blob/master/images/tag_collection.png)  
 > A collection of Sosolimited’s favorite type foundries and distributors, all in one place. 
 
