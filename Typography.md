@@ -14,18 +14,18 @@ This lesson on typography aims to establish a shared language and base of knowle
 # What is typography? 
 In this guide, we define typography as the art and technique of arranging type. Typography has the power to establish the tone and character of a composition, control legibility, set pacing, and make content accessible to the reader. Typography is the decisions we make when choosing a font, setting the margins, and bolding the headlines of a term paper. But good typography goes much further, considering everything from the layout of a composition to the number of words in a line of text to the spaces between individual letters. Its foundations, rules, and terminology are rooted in a history of printed matter, but the principles of typography have evolved alongside of technology to include considerations particularly for the screen. 
 
-> [Typotheque: What is Typography?](https://www.typotheque.com/articles/what_is_typography)  
+> <a href="https://www.typotheque.com/articles/what_is_typography" target="_blank">Typotheque: What is Typography?</a>    
 > ![ARTICLE](https://github.com/sosolimited/Design-Handbook/blob/master/images/tag_article.png)  
 > Typeface designer Peter Bil’ak offers an insightful definition of typography with a dash of history. 
 
 # Type terminology
 It’s important to learn the language and terminology of typography in order to effectively communicate with designers. 
 
-> [Playtype’s Typographer’s Glossary](https://playtype.com/about/typefaces/glossary){:target="_blank"}  
+> <a href="https://playtype.com/about/typefaces/glossary" target="_blank">Playtype’s Typographer’s Glossary</a>  
 > ![REFERENCE](https://github.com/sosolimited/Design-Handbook/blob/master/images/tag_reference.png)  
 > The Typographer’s Glossary from the Playtype type foundry is an illustrated glossary of typography terminology from letterform anatomy to typesetting vocabulary. A type foundry is a company that designs and distributes typefaces.
 
-> [Fontshop's Glossary](https://www.fontshop.com/glossary){:target="_blank"}  
+> <a href="https://www.fontshop.com/glossary" target="_blank">Fontshop's Glossary</a>  
 > ![REFERENCE](https://github.com/sosolimited/Design-Handbook/blob/master/images/tag_reference.png)  
 > Fontshop has created an alphabetical glossary of type terms with a bit more practical knowledge of screen-based typography included.
 
