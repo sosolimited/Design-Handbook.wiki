@@ -34,19 +34,19 @@ There are a lot of typefaces available on the interwebs, some free and some expe
 
 Here’s a curated collection of some of the better free fonts on Google, as well as a list of Soso’s favorite type foundries.
 
-> [Better Google Fonts ](http://somadesign.ca/demos/better-google-fonts/){:target="_blank"}   
+> <a href="http://somadesign.ca/demos/better-google-fonts/" target="_blank">Better Google Fonts</a>     
 > ![REFERENCE](https://github.com/sosolimited/Design-Handbook/blob/master/images/tag_reference.png)    
 > A curated list of 91 free Google web fonts that have multiple weights and styles within their families. These typefaces are generally more versatile and well-designed for body copy than some of the single-weight display faces available.
  
-> [Beautiful Web Type](http://hellohappy.org/beautiful-web-type/){:target="_blank"}  
+> <a href="http://hellohappy.org/beautiful-web-type/" target="_blank">Beautiful Web Type</a>       
 > ![WEBSITE](https://github.com/sosolimited/Design-Handbook/blob/master/images/tag_website.png)  
 > A well-designed typographic specimen of some of the best free Google fonts. See them in action and click on any text to link to its page on Google fonts.
 
-> [SOSO Typography on Dropmark](http://drp.mk/Q5V7){:target="_blank"}  
+> <a href="http://drp.mk/Q5V7" target="_blank">SOSO Typography on Dropmark</a>  
 > ![COLLECTION](https://github.com/sosolimited/Design-Handbook/blob/master/images/tag_collection.png)  
 > A collection of Sosolimited’s favorite type foundries and distributors, all in one place. 
 
-> [WhatFont Chrome Web Extension](https://chrome.google.com/webstore/detail/whatfont/jabopobgcpjmedljpbcaablpmlmfcogm)  
+> <a href="https://chrome.google.com/webstore/detail/whatfont/jabopobgcpjmedljpbcaablpmlmfcogm" target="_blank">WhatFont Chrome Web Extension</a>  
 > ![TOOL](https://github.com/sosolimited/Design-Handbook/blob/master/images/tag_tool.png)  
 > This Chrome extension instantly detects the web font in use wherever you hover your mouse. Install it, restart your browser, then check out a few of your favorite websites to see what fonts they’re using.
 
