@@ -1,13 +1,13 @@
-# Design for Screens  
+This lesson is divided into 3 main sections: Type, Image, and Workflow. It’s chock full of great tools and references for creating pixel-perfect, typographically-excellent designs while improving your process and efficiency. 
 
-Designers need to take special considerations when designing for screens. This lesson is divided into 3 main sections: Type, Image, and Workflow. It’s chock full of great tools and references for creating pixel-perfect, typographically-excellent designs while improving your process and efficiency. 
+> **Contents**  
+> [Type](#type)  
 
-
-## Type  
+# Type  
 Great strides have been made in the past 10 years to improve the quality of type on screen. From web-optimized hinting to better anti-aliasing and display modes, typography on the web and beyond is becoming more and more controllable. This section dives deep into the nuances of setting type on screen, beginning with a look back at the history of text encoding and font rendering. 
 
 > <href="http://betterexplained.com/articles/unicode/" target="_blank">Unicode and You</a>   
-> ARTICLE  
+> ![ARTICLE](https://github.com/sosolimited/Design-Handbook/blob/master/images/tag_article.png)    
 > This article describes the evolution of text encoding for screens, from ASCII and code pages to Unicode. Dig deep into the differences between UTF-8 and UTF-7. Get ready to get real technical real fast.  
 
 Evaluating type for different screen resolutions
@@ -17,44 +17,42 @@ Font files are designed as vector outlines of letters. When a system displays a 
 
 So, what can you do to ensure your typography looks great on many screens/browsers? In this section we take a look at why type renders the way it does, and we’ll explore the ways you can take control over the way your type renders.
 
-About Anti-aliasing
-REFERENCE
-Your screen is composed of square, gridded pixels. When rendering fonts, your computer fits the outlines of the font to the nearest pixels. This would result in jagged, stair-stepped edges if not for anti-aliasing. Anti-aliasing smooths the appearance of type on screen by adding semi-transparent pixels along the edges of letterforms.  Follow the link to a short and simple explanation of anti-aliasing.
+> About Anti-aliasing  
+> ![REFERENCE](https://github.com/sosolimited/Design-Handbook/blob/master/images/tag_reference.png)   
+> Your screen is composed of square, gridded pixels. When rendering fonts, your computer fits the outlines of the font to the nearest pixels. This would result in jagged, stair-stepped edges if not for anti-aliasing. Anti-aliasing smooths the appearance of type on screen by adding semi-transparent pixels along the edges of letterforms.  Follow the link to a short and simple explanation of anti-aliasing.
 
+> A Closer Look At Font Rendering  
+> ![ARTICLE](https://github.com/sosolimited/Design-Handbook/blob/master/images/tag_article.png)  
+> This article describes the evolution of rendering strategies for type on screen. Learn the difference between black & white, grayscale, and subpixel rendering and how they are implemented in different operating systems. 
 
-A Closer Look At Font Rendering
-ARTICLE
-This article describes the evolution of rendering strategies for type on screen. Learn the difference between black & white, grayscale, and subpixel rendering and how they are implemented in different operating systems. 
+> Font hinting  
+> ![ARTICLE](https://github.com/sosolimited/Design-Handbook/blob/master/images/tag_article.png)  
+> Type designer Peter Bil’ak compares hinted and non-hinted fonts as they render in different operating systems. Hinted fonts include specific adjustments that the typographer has encoded to help them display more consistently at small sizes. Just because you can convert any font into a web-font doesn’t mean that you should; if the font isn’t hinted and optimized for screen display, the rendering will suffer at smaller sizes or on low resolution screens. Even if a font is hinted, it doesn’t mean it will display the same way on different screens; some operating systems try to fit the outlines of a font to a whole pixel grid (often losing the details), while others try to preserve the original design (but sacrificing clarity).
 
-Font hinting
-ARTICLE
-Type designer Peter Bil’ak compares hinted and non-hinted fonts as they render in different operating systems. Hinted fonts include specific adjustments that the typographer has encoded to help them display more consistently at small sizes. Just because you can convert any font into a web-font doesn’t mean that you should; if the font isn’t hinted and optimized for screen display, the rendering will suffer at smaller sizes or on low resolution screens. Even if a font is hinted, it doesn’t mean it will display the same way on different screens; some operating systems try to fit the outlines of a font to a whole pixel grid (often losing the details), while others try to preserve the original design (but sacrificing clarity).
-
-Extra Credit: The Ails of Typographic Anti-aliasing
-ARTICLE
-This article on Smashing Magazine offers an even deeper look at the control you have over the way a font renders, whether it be in a Firefox browser running on a PC or in your Photoshop documents on your Mac. Learn about the differences in anti-aliasing technologies for HTML, images and sIFR. 
+> Extra Credit: The Ails of Typographic Anti-alsing    
+> ![ARTICLE](https://github.com/sosolimited/Design-Handbook/blob/master/images/tag_article.png)  
+> This article on Smashing Magazine offers an even deeper look at the control you have over the way a font renders, whether it be in a Firefox browser running on a PC or in your Photoshop documents on your Mac. Learn about the differences in anti-aliasing technologies for HTML, images and sIFR. 
 
 The options for good typography become much more limited when designing content for very low resolution screens. Anti-aliasing often produced poor results when setting text at small sizes or on very-low res screens, as the addition of semi-transparent “smoothing” pixels makes the type look fuzzy at that scale. Bitmap fonts, originally designed for early screen technologies in the 80s, consist of a matrix of pixels that is redrawn for each weight and size variation of each glyph to lock to the screen’s pixel grid. 
 
-Lo-res font 
-TOOL?
-The Lo-res font from Emigre’s Zuzana Licko is a coarse bitmap font with many weights and sizes. From the Emigre website: “In order to achieve perfect pixel control at small sizes, bitmap designs incorporate the pixels in their structure. The result is that the pixels remain apparent when the fonts are scaled to other sizes. (Their apparent resolution does not increase as the resolution of the output device is increased, for example, from video display to a printed page.) Therefore, each bitmap design is tied to a resolution.” 
+> Lo-res font   
+> ![TOOL](https://github.com/sosolimited/Design-Handbook/blob/master/images/tag_tool.png)    
+> The Lo-res font from Emigre’s Zuzana Licko is a coarse bitmap font with many weights and sizes. From the Emigre website: “In order to achieve perfect pixel control at small sizes, bitmap designs incorporate the pixels in their structure. The result is that the pixels remain apparent when the fonts are scaled to other sizes. (Their apparent resolution does not increase as the resolution of the output device is increased, for example, from video display to a printed page.) Therefore, each bitmap design is tied to a resolution.”   
 
-
-Setting Beautiful Type on screen
+# Setting beautiful type on screen  
 Setting beautiful type on screen is a challenge. Typography is all about the details, but a lot of those details are out of your control when negotiating resizable windows and browsers that all render type differently. Get acquainted with the possibilities and limitations of typography on the web in this introduction to the world of digital typographic nuance.  
 
-Size Matters: Balancing Line Length And Font Size In Responsive Web Design
-ARTICLE
-Both line length and font size affect the readability of text. Learn the basic rules for adjusting font size and line length on screens of different sizes, whether they be tiny smartphones or giant high-res monitors. This article mainly focuses on responsive web design, but the typography guidelines it discusses can easily be applied to other screen-based media.
+> Size Matters: Balancing Line Length And Font Size In Responsive Web Design  
+> ![ARTICLE](https://github.com/sosolimited/Design-Handbook/blob/master/images/tag_article.png)  
+> Both line length and font size affect the readability of text. Learn the basic rules for adjusting font size and line length on screens of different sizes, whether they be tiny smartphones or giant high-res monitors. This article mainly focuses on responsive web design, but the typography guidelines it discusses can easily be applied to other screen-based media.
 
-Setting Type on the Web to a Baseline Grid
-ARTICLE
-After establishing appropriate column widths and type sizes, consider the vertical rhythm of the lines of text in your composition. This article gets real technical as it describes how to implement a baseline grid in HTML and CSS.
+> Setting Type on the Web to a Baseline Grid  
+> ![ARTICLE](https://github.com/sosolimited/Design-Handbook/blob/master/images/tag_article.png)  
+> After establishing appropriate column widths and type sizes, consider the vertical rhythm of the lines of text in your composition. This article gets real technical as it describes how to implement a baseline grid in HTML and CSS.
 
-The Elements of Typographic Style Applied to the Web
-REFERENCE
-It is absolutely possible to achieve nuanced and typography on the web. This resource takes the typographic rules and principles outlined in Robert Bringhurst’s typography bible The Elements of Typographic Style and explains how to accomplish each using techniques available in HTML and CSS.
+> The Elements of Typographic Style Applied to the Web  
+> ![REFERENCE](https://github.com/sosolimited/Design-Handbook/blob/master/images/tag_reference.png)   
+> It is absolutely possible to achieve nuanced and typography on the web. This resource takes the typographic rules and principles outlined in Robert Bringhurst’s typography bible The Elements of Typographic Style and explains how to accomplish each using techniques available in HTML and CSS.
 
-Going Further
+# Going Further
 Type on Screen by Ellen Lupton
