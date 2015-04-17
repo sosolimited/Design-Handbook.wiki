@@ -50,7 +50,7 @@ Here’s a curated collection of some of the better free fonts on Google, as wel
 > ![TOOL](https://github.com/sosolimited/Design-Handbook/blob/master/images/tag_tool.png)  
 > This Chrome extension instantly detects the web font in use wherever you hover your mouse. Install it, restart your browser, then check out a few of your favorite websites to see what fonts they’re using.
 
-> _Extra Credit:_ [What's The Difference Between A Font And A Typeface?](http://www.fastcodesign.com/3028971/whats-the-difference-between-a-font-and-a-typeface)  
+> _Extra Credit:_ <a href="http://www.fastcodesign.com/3028971/whats-the-difference-between-a-font-and-a-typeface" target="_blank">What's The Difference Between A Font And A Typeface?</a>  
 > ![ARTICLE](https://github.com/sosolimited/Design-Handbook/blob/master/images/tag_article.png)  
 > This little article describes the distinction between the terms ‘typeface’ and ‘font’ if you want to get real technical with your terminology.
 
@@ -84,7 +84,7 @@ We further break down serif and sans-serif typefaces into classifications that a
 ![Geometric Sans Typefaces](https://github.com/sosolimited/Design-Handbook/blob/master/images/classification_geosans.gif)
 **Geometric sans-serif** types, are based on geometric forms, like perfect circles and triangular joins. Emerging in Germany in the mid-1920s, the geometric sans was closely linked to architectural and industrial design ideas of the age, specifically the German art school Bauhaus. The starkness of these faces makes them great for headings, but lack of stroke contrast makes them less legible at small sizes. 
 
-> [The History of Typography](https://www.youtube.com/watch?v=wOgIkxAfJsk)    
+> <a href="https://www.youtube.com/watch?v=wOgIkxAfJsk" target="_blank">The History of Typography</a>    
 > ![VIDEO](https://github.com/sosolimited/Design-Handbook/blob/master/images/tag_video.png)   
 > A playful, 5-minute overview of type history and classification.
 
@@ -102,11 +102,11 @@ Have you ever wondered how a designer chooses two typefaces that will work toget
 * Keep it simple — try just two typefaces
 * Use different point sizes
 
-> [Best Practices of Combining Typefaces](http://www.smashingmagazine.com/2010/11/04/best-practices-of-combining-typefaces/)  
+> <a href="http://www.smashingmagazine.com/2010/11/04/best-practices-of-combining-typefaces/" target="_blank">Best Practices of Combining Typefaces</a>  
 > ![ARTICLE](https://github.com/sosolimited/Design-Handbook/blob/master/images/tag_article.png)  
 > Read Bonneville’s article and check out his examples of typeface pairings that work and that don’t work. 
 
-> [Type Connection](http://www.typeconnection.com/)  
+> <a href="http://www.typeconnection.com/" target="_blank">Type Connection</a>    
 > ![GAME](https://github.com/sosolimited/Design-Handbook/blob/master/images/tag_game.png)  
 > Designed by Aura Seltzer, Type Connection teaches you strategies for pairing typefaces through an game where you match up type pairs and send them on dates. The game features workhorse typefaces and portrays each as a character searching for love. 
 
@@ -128,11 +128,11 @@ Typeface
 As a general rule, try to employ no more than 3 cues to distinguish each level in the hierarchy. Some redundancy is helpful, but exercising restraint can help you create a more cohesive design.
 
 
-> [Understanding Typographic Hierarchy](http://webdesign.tutsplus.com/articles/understanding-typographic-hierarchy--webdesign-11636) by Jeremy Loyd  
+> <a href="http://webdesign.tutsplus.com/articles/understanding-typographic-hierarchy--webdesign-11636" target="_blank">Understanding Typographic Hierarchy</a> by Jeremy Loyd  
 > ![ARTICLE](https://github.com/sosolimited/Design-Handbook/blob/master/images/tag_article.png)   
 > An illustrated explanation of how to apply basic visual cues to create hierarchy.
 
-> [Typographic Hierarchy Examples](https://www.pinterest.com/jlittman/typographic-hierarchy/)   
+> <a href="https://www.pinterest.com/jlittman/typographic-hierarchy/" target="_blank">Typographic Hierarchy Examples</a>   
 > ![COLLECTION](https://github.com/sosolimited/Design-Handbook/blob/master/images/tag_collection.png)  
 > This pinterest board contains some excellent examples of typographic hierarchy. 
 
@@ -146,18 +146,18 @@ Here are a few guidelines to help you achieve beautifully nuanced and legible ty
 * **Know your punctuation.** Use the hyphen, m-dash, and n-dash glyphs when appropriate. Change straight quotes to curved quotes in all instances (except for _inch_ or _foot_ marks).
 * **Increase tracking for type set in all caps.** Adding a little more space between the letters makes all caps text much easier to read.
 
-> _Extra Credit:_ [Style Manual](http://stylemanual.org/)    
+> _Extra Credit:_ <a href="http://stylemanual.org/" target="_blank">Style Manual</a>    
 > ![REFERENCE](https://github.com/sosolimited/Design-Handbook/blob/master/images/tag_reference.png)  
 > It is often the typographer's responsibility to make sure that the text itself is up to snuff, with consistent punctuation, spacing, etc. The Style Manual distills rules for punctuation from various sources. Check out the section on dashes to learn the right way to use hyphens, em-dashes, and en-dashes. 
 
 # Going further
 Here are a few recommended books and resources to check out if you’d like to continue learning about typography. 
 
-[The Elements of Typographic Style](http://www.amazon.com/The-Elements-Typographic-Style-Anniversary/dp/0881792128/ref=pd_sim_b_3?ie=UTF8&refRID=027K2D9WYEXDNBERR392) by Robert Bringhurst  
-[A Type Primer](http://www.amazon.com/A-Type-Primer-2nd-Edition/dp/0205066445/ref=pd_sim_b_13?ie=UTF8&refRID=01KRSBABE8YR0HNKPACW) by John Kane  
-[Thinking With Type](http://www.amazon.com/Thinking-Type-2nd-revised-expanded/dp/1568989695) by Ellen Lupton  
-[Type Basics](http://www.thinkingwithtype.com/misc/Type_Basics.pdf) (pdf presentation created by Ellen Lupton)  
-[Hack Design Lessons on Typography](https://hackdesign.org/lessons/#typography) (free self-paced lessons)
+<a href="http://www.amazon.com/The-Elements-Typographic-Style-Anniversary/dp/0881792128/ref=pd_sim_b_3?ie=UTF8&refRID=027K2D9WYEXDNBERR392" target="_blank">The Elements of Typographic Style</a> by Robert Bringhurst  
+<a href="http://www.amazon.com/A-Type-Primer-2nd-Edition/dp/0205066445/ref=pd_sim_b_13?ie=UTF8&refRID=01KRSBABE8YR0HNKPACW" target="_blank">A Type Primer</a> by John Kane  
+<a href="http://www.amazon.com/Thinking-Type-2nd-revised-expanded/dp/1568989695" target="_blank">Thinking With Type"</a> by Ellen Lupton  
+<a href="http://www.thinkingwithtype.com/misc/Type_Basics.pdf" target="_blank">Type Basics</a> (pdf presentation created by Ellen Lupton)  
+<a href="https://hackdesign.org/lessons/#typography" target="_blank">Hack Design Lessons on Typography</a> (free self-paced lessons)
 
 ***    
 
