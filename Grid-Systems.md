@@ -86,15 +86,15 @@ When implementing a baseline grid in code, it can be helpful to tile a png of th
 # Software-Specific Grid Workflows   
 The workflows for creating and implementing grids are specific to the software platforms you are using to design and code. InDesign has great built-in grid and layout controls, but is not often the best choice when designing for screens. Here are some tips, tricks, and workflows for designing with grids in various applications:
 
-> [Establishing Your Grid in Photoshop](http://www.smashingmagazine.com/2011/11/09/establishing-your-grid-in-photoshop/)  
+> <a href="http://www.smashingmagazine.com/2011/11/09/establishing-your-grid-in-photoshop/" target="_blank">Establishing Your Grid in Photoshop</a>  
 > ![TUTORIAL](https://github.com/sosolimited/Design-Handbook/blob/master/images/tag_tutorial.png)  
 > This post from Smashing Magazine teaches you methods for creating grids in Photoshop, especially handy for web and UI design.
 
-> [Adobe InDesign: Baseline Alignment Across Columns](http://blog.rockymountaintraining.com/adobe-indesign-baseline-alignment-across-columns/)   
+> <a href="http://blog.rockymountaintraining.com/adobe-indesign-baseline-alignment-across-columns/" target="_blank">Adobe InDesign: Baseline Alignment Across Columns</a>   
 > ![TUTORIAL](https://github.com/sosolimited/Design-Handbook/blob/master/images/tag_tutorial.png)    
 > Set up your margins, columns, and baseline grid to work together in harmony in InDesign. 
 
-> [Making Grids in Illustrator](http://font.is/grid-systems-making-grids-in-illustrator/)  
+> <a href="http://font.is/grid-systems-making-grids-in-illustrator/" target="_blank">Making Grids in Illustrator</a>  
 > ![TUTORIAL](https://github.com/sosolimited/Design-Handbook/blob/master/images/tag_tutorial.png)    
 > Making grids in Illustrator is more involved, but not impossible. 
 
