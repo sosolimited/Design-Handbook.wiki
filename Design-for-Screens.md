@@ -12,7 +12,7 @@ Great strides have been made in the past 10 years to improve the quality of type
 > ![ARTICLE](https://github.com/sosolimited/Design-Handbook/blob/master/images/tag_article.png)    
 > This article describes the evolution of text encoding for screens, from ASCII and code pages to Unicode. Dig deep into the differences between UTF-8 and UTF-7. Get ready to get real technical real fast.  
 
-## Evaluating type for different screen resolutions  
+### Evaluating type for different screen resolutions  
 The same typeface can look wildly different on different computers, different web browsers—even at different sizes in a single window. Much of this inconsistency can be attributed to the way the system rasterizes a font for display. 
 
 Font files are designed as vector outlines of letters. When a system displays a font, that precise, ideal vector shape has to be expressed in a coarser grid of pixels, slave to the resolution of the display. If we lived in a world of only super-high-res screens, all fonts would render consistently. But we don’t.
@@ -41,7 +41,7 @@ The options for good typography become much more limited when designing content 
 > ![TOOL](https://github.com/sosolimited/Design-Handbook/blob/master/images/tag_tool.png)    
 > The Lo-res font from Emigre’s Zuzana Licko is a coarse bitmap font with many weights and sizes. From the Emigre website: “In order to achieve perfect pixel control at small sizes, bitmap designs incorporate the pixels in their structure. The result is that the pixels remain apparent when the fonts are scaled to other sizes. (Their apparent resolution does not increase as the resolution of the output device is increased, for example, from video display to a printed page.) Therefore, each bitmap design is tied to a resolution.”   
 
-## Setting beautiful type on screen  
+### Setting beautiful type on screen  
 Setting beautiful type on screen is a challenge. Typography is all about the details, but a lot of those details are out of your control when negotiating resizable windows and browsers that all render type differently. Get acquainted with the possibilities and limitations of typography on the web in this introduction to the world of digital typographic nuance.  
 
 > <a href="http://www.smashingmagazine.com/2014/09/29/balancing-line-length-font-size-responsive-web-design/" target="_blank">Size Matters: Balancing Line Length And Font Size In Responsive Web Design</a>  
@@ -56,7 +56,7 @@ Setting beautiful type on screen is a challenge. Typography is all about the det
 > ![REFERENCE](https://github.com/sosolimited/Design-Handbook/blob/master/images/tag_reference.png)   
 > It is absolutely possible to achieve nuanced and typography on the web. This resource takes the typographic rules and principles outlined in Robert Bringhurst’s typography bible The Elements of Typographic Style and explains how to accomplish each using techniques available in HTML and CSS.
 
-## Going Further
+### Going Further
 <a href="http://www.amazon.com/Type-Screen-Critical-Designers-Developers/dp/161689170X/ref=pd_sim_b_1?ie=UTF8&refRID=1BZD8RF8594RNHKEB6Q6" target="_blank">Type on Screen</a> by Ellen Lupton
 
 # Image
