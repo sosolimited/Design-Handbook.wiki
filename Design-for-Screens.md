@@ -2,6 +2,8 @@ This lesson is divided into 3 main sections: Type, Image, and Workflow. It’s c
 
 > **Contents**  
 > [Type](#type)  
+> Image (#image)  
+> Workflow (#workflow)     
 
 # Type  
 Great strides have been made in the past 10 years to improve the quality of type on screen. From web-optimized hinting to better anti-aliasing and display modes, typography on the web and beyond is becoming more and more controllable. This section dives deep into the nuances of setting type on screen, beginning with a look back at the history of text encoding and font rendering. 
@@ -56,3 +58,7 @@ Setting beautiful type on screen is a challenge. Typography is all about the det
 
 ## Going Further
 <a href="http://www.amazon.com/Type-Screen-Critical-Designers-Developers/dp/161689170X/ref=pd_sim_b_1?ie=UTF8&refRID=1BZD8RF8594RNHKEB6Q6" target="_blank">Type on Screen</a> by Ellen Lupton
+
+# Image
+
+# Workflow
