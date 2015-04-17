@@ -50,7 +50,7 @@ Knowing your type size will help you determine the optimal width for your grid c
 **4. Determine the number of grid columns**
 When choosing the number of columns to work with, it’s a good idea to use an integer that can divide cleanly, either in half or in thirds, though certain content may warrant a more unusual grid. Your text column could span 1 column in your grid, or you could subdivide the text column width to create a grid with more columns. Generally, the more columns, the greater the flexibility you will have. This is not to say more is always better; too many columns and the structure behind your gridded alignment will disintegrate. 
 
-> _Extra Credit:_ [The Infinite Grid](http://alistapart.com/article/the-infinite-grid)   
+> _Extra Credit:_ <a href="http://alistapart.com/article/the-infinite-grid" target="_blank">The Infinite Grid</a>    
 > ![ARTICLE](https://github.com/sosolimited/Design-Handbook/blob/master/images/tag_article.png)   
 > In today’s technological environment, we are often designing for a medium with no fixed dimensions. Designers are working towards creating layouts that can seamlessly shift and resize between multiple screen sizes. This article advocates for a fluid approach to responsive design and discusses some best practices that go beyond designing distinct layouts for different screen sizes.
 
@@ -61,7 +61,7 @@ Evenly sized and spaced columns are not the only way to go when designing a grid
 
 This 1:1.61 ratio appears throughout nature, establishing pleasing visual relationships between elements. In grid design, the Golden Ratio can be used to set proportional relationships between column sizes or content modules. 
 
-> [Content-Out Layout](http://alistapart.com/article/content-out-layout)  
+> <a href="http://alistapart.com/article/content-out-layout" target="_blank">Content-Out Layout</a>  
 > ![ARTICLE](https://github.com/sosolimited/Design-Handbook/blob/master/images/tag_article.png)    
 > Nathan Ford’s article on A List Apart demonstrates the implementation of golden-ratio-based grid systems on screen. 
 
@@ -102,24 +102,24 @@ The workflows for creating and implementing grids are specific to the software p
 # Tools  
 There are a bunch of resources online that make it much easier to implement a grid in screen-based media, both for designers and developers. Here are a few favorites:
 
-> [Gridpak](http://gridpak.com/)  
+> <a href="http://gridpak.com/" target="_blank">Gridpak</a>  
 > ![TOOL](https://github.com/sosolimited/Design-Handbook/blob/master/images/tag_tool.png)    
 > Gridpak’s GUI allows you to quickly design and generate responsive grids with breakpoints for web design. Play with setting your columns for multiple breakpoints and download the bundle of custom files.
 
-> [Gridlover](http://www.gridlover.net/app/)  
+> <a href="http://www.gridlover.net/app/" target="_blank">Gridlover</a>    
 > ![TOOL](https://github.com/sosolimited/Design-Handbook/blob/master/images/tag_tool.png)    
 > The Gridlover tool lets you play around with the parameters of a screen typography on a baseline grid and see your changes in realtime. After you adjust the font sizes, line height, and scale ratio of text elements to your liking, it provides you with the markdown and CSS.
 
-> [GuideGuide](http://guideguide.me/)   
+> <a href="http://guideguide.me/" target="_blank">GuideGuide</a>   
 > ![TOOL](https://github.com/sosolimited/Design-Handbook/blob/master/images/tag_tool.png)    
 > This Photoshop extension provides an interface for creating grids and guidleines by setting your columns, margins, and gutters.
 
-> [Golden Grid System](http://goldengridsystem.com/)   
+> <a href="http://goldengridsystem.com/" target="_blank">Golden Grid System</a>   
 > ![TOOL](https://github.com/sosolimited/Design-Handbook/blob/master/images/tag_tool.png)    
 > A folding grid for responsive web design. Resize the page and click on the hamburger stack icon in the upper right corner to see it in action.
 
 # Going further
-[Grid Systems in Graphic Design](http://www.amazon.com/Grid-Systems-Graphic-Design-Communication/dp/3721201450/ref=pd_sim_b_1?ie=UTF8&refRID=06J3A9N2C69RVJETSNG6) by Josef Muller-Brockman  
-[Making and Breaking the Grid](http://www.amazon.com/Making-Breaking-Grid-Graphic-Workshop/dp/1592531253/ref=pd_bxgy_b_img_z) by Timothy Samara  
-[The Vignelli Canon](http://www.vignelli.com/canon.pdf) pdf by Massimo Vignelli  
-[Grids & Experimental Typography](http://www.thinkingwithtype.com/misc/Experimental_Typography.pdf) pdf presentation by Ellen Lupton  
+<a href="http://www.amazon.com/Grid-Systems-Graphic-Design-Communication/dp/3721201450/ref=pd_sim_b_1?ie=UTF8&refRID=06J3A9N2C69RVJETSNG6" target="_blank">Grid Systems in Graphic Design</a> by Josef Muller-Brockman  
+<a href="http://www.amazon.com/Making-Breaking-Grid-Graphic-Workshop/dp/1592531253/ref=pd_bxgy_b_img_z" target="_blank">Making and Breaking the Grid</a> by Timothy Samara  
+<a href="http://www.vignelli.com/canon.pdf" target="_blank">The Vignelli Canon</a> pdf by Massimo Vignelli  
+<a href="http://www.thinkingwithtype.com/misc/Experimental_Typography.pdf" target="_blank">Grids & Experimental Typography</a> pdf presentation by Ellen Lupton  
