@@ -19,7 +19,7 @@ In this guide, we define typography as the art and technique of arranging type. 
 > Typeface designer Peter Bil’ak offers an insightful definition of typography with a dash of history. 
 
 # Type terminology
-It’s important to learn the language and terminology of typography in order to effectively communicate with designers. 
+Both designers and developers should learn some basic terminology in order to effectively communicate about the typography in their work. 
 
 > <a href="https://playtype.com/about/typefaces/glossary" target="_blank">Playtype’s Typographer’s Glossary</a>  
 > ![REFERENCE](https://github.com/sosolimited/Design-Handbook/blob/master/images/tag_reference.png)  
