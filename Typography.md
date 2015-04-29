@@ -12,7 +12,7 @@ This lesson on typography aims to establish a shared language and base of knowle
 
 
 # What is typography? 
-In this guide, we define typography as the art and technique of arranging type. Typography has the power to establish the tone and character of a composition, control legibility, set pacing, and make content accessible to the reader. Typography is the decisions we make when choosing a font, setting the margins, and bolding the headlines of a term paper. But good typography goes much further, considering everything from the layout of a composition to the number of words in a line of text to the spaces between individual letters. Its foundations, rules, and terminology are rooted in a history of printed matter, but the principles of typography have evolved alongside of technology to include considerations particularly for the screen. 
+In this guide, we define typography as the art and technique of arranging type. Typography has the power to establish the tone and character of a composition, control legibility, set pacing, and make content accessible to the reader. Typography includes the decisions we make when choosing the font and setting the margins of a term paper. But good typography goes much further, considering everything from the layout of the composition to the amount of space between individual letters. Its foundations, rules, and terminology are rooted in a history of printed matter, but the principles of typography have evolved alongside of technology to include considerations particularly for the screen. 
 
 > <a href="https://www.typotheque.com/articles/what_is_typography" target="_blank">Typotheque: What is Typography?</a>    
 > ![ARTICLE](https://github.com/sosolimited/Design-Handbook/blob/master/images/tag_article.png)  
