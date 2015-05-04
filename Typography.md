@@ -4,7 +4,7 @@ This lesson on typography aims to establish a shared language and base of knowle
 > [What is typography](#what-is-typography)  
 > [Type terminology](#type-terminology)  
 > [Choosing a typeface](#choosing-a-typeface)  
-> [Type classification](#type-classification)  
+> [Typeface classification](#typeface-classification)  
 > [Combining typefaces](#combining-typefaces)  
 > [Hierarchy](#hierarchy)  
 > [Typographic detail](#typographic-detail)  
