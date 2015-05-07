@@ -11,7 +11,7 @@ Learn the basics of typography with a particular emphasis on working with text o
 **[02. Grid Systems](https://github.com/sosolimited/Design-Handbook/wiki/Grid-Systems)**  
 This lesson focuses on designing with grid systems. We will cover terminology, types of grids, best practices for designing grid systems, the mathematical underpinnings of grids, and some practical tools to help you implement them in your work.
 
-**03. Design for Screens** _(coming soon)_   
+**[03. Design for Screens](https://github.com/sosolimited/Design-Handbook/wiki/Design-for-Screens)** _(in progress)_   
 Designers need to take special considerations when designing for screen-based media. This lesson is full of great tools and references for creating pixel-perfect, typographically-excellent designs while improving your process and efficiency. 
 
 ## About this wiki
