@@ -91,16 +91,18 @@ We further break down serif and sans-serif typefaces into classifications that a
 # Combining typefaces 
 Have you ever wondered how a designer chooses two typefaces that will work together well in a composition? It isn’t an exact science, but there are some guidelines that can help you learn to pair typefaces. Douglas Bonneville of Smashing Magazine suggests these strategies:
 
-* Combine a sans-serif with a serif
-* Avoid similar classifications
-* Assign distinct roles
-* Contrast font weights
-* Create variation in typographic color
-* Don’t mix moods
-* Contrast distinct with neutral
-* Avoid combinations that are too disparate
-* Keep it simple — try just two typefaces
-* Use different point sizes
+**Combine a sans-serif with a serif**  
+**Avoid similar classifications**  
+![Assign distinct roles](https://github.com/sosolimited/Design-Handbook/blob/master/images/ct_assign-distinct-roles.png)  
+**Assign distinct roles.** "All in all, there are 4 fonts from 3 typefaces being used here, and they all pull together into a cohesive design, because each role assigned to a font is fixed and is very clearly defined in the typographic hierarchy. When in doubt, define!"  
+**Contrast font weights**  
+**Create variation in typographic color**  
+**Don’t mix moods**  
+**Contrast distinct with neutral**  
+![Avoid combinations that are too disparate](https://github.com/sosolimited/Design-Handbook/blob/master/images/ct_avoid-disparate-font-combinations.png)  
+**Avoid combinations that are too disparate** "On the left, we have Antique Olive Nord — an extremely heavy font — paired with Garamond Narrow. The over-zealous contrast and its effects are apparent. In most cases, this extreme contrast goes beyond attention-getting and goes right to awkward. It doesn’t serve the message of the copy well."    
+**Keep it simple — try just two typefaces**  
+**Use different point sizes**  
 
 > <a href="http://www.smashingmagazine.com/2010/11/04/best-practices-of-combining-typefaces/" target="_blank">Best Practices of Combining Typefaces</a>  
 > ![ARTICLE](https://github.com/sosolimited/Design-Handbook/blob/master/images/tag_article.png)  
