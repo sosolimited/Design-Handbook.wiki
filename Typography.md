@@ -61,36 +61,36 @@ Display typefaces have less concern for readability and more potential for using
 
 ![Font Families](https://github.com/sosolimited/Design-Handbook/blob/master/images/fontfamilies.gif)
 
-We further break down serif and sans-serif typefaces into classifications that are rooted in the history of typeface design:
+We further break down serif and sans-serif typefaces into classifications that are rooted in the history of typeface design:  
 <br>
-![Humanist Serif Typefaces](https://github.com/sosolimited/Design-Handbook/blob/master/images/classification_oldstyle.gif)
-**Humanist** letterforms are closely connected to classical calligraphy and the movement of the hand. These typefaces were originally created during the Renaissance period (15th & 16th centuries) and are often used as body copy.
+![Humanist Serif Typefaces](https://github.com/sosolimited/Design-Handbook/blob/master/images/classification_oldstyle.gif)  
+**Humanist** letterforms are closely connected to classical calligraphy and the movement of the hand. These typefaces were originally created during the Renaissance period (15th & 16th centuries) and are often used as body copy.  
 <br>
-![Transitional Serif Typefaces](https://github.com/sosolimited/Design-Handbook/blob/master/images/classification_transserif.gif)
-**Transitional** typefaces have sharper serifs and a more vertical axis than humanist letters. More refined than their predecessors, these typefaces were first created in the late 17th and 18th centuries.
+![Transitional Serif Typefaces](https://github.com/sosolimited/Design-Handbook/blob/master/images/classification_transserif.gif)  
+**Transitional** typefaces have sharper serifs and a more vertical axis than humanist letters. More refined than their predecessors, these typefaces were first created in the late 17th and 18th centuries.   
 <br>
-![Modern Serif Typefaces](https://github.com/sosolimited/Design-Handbook/blob/master/images/classification_modern.gif)
-**Modern** or Didone typefaces have thin, rectangular serifs and sharp contrast between thick and thin strokes. First appearing in the late 18th century, Didones work best at large sizes, such as display type and titles. These highly stylized letterforms are often associated with the fashion industry.
+![Modern Serif Typefaces](https://github.com/sosolimited/Design-Handbook/blob/master/images/classification_modern.gif)  
+**Modern** or Didone typefaces have thin, rectangular serifs and sharp contrast between thick and thin strokes. First appearing in the late 18th century, Didones work best at large sizes, such as display type and titles. These highly stylized letterforms are often associated with the fashion industry.  
 <br>
-![Slab Serif Typefaces](https://github.com/sosolimited/Design-Handbook/blob/master/images/classification_slab.gif)
-**Slab serif** typefaces are bold and decorative, introduced in the 19th century for use in advertising. Also referred to as Egyptian, these heavy, blocky typefaces don’t actually have anything to do with Egypt (interest in Egypt was just trendy at the time). The original slab serif types were designed to grab attention at large display sizes, but modern slabs like H&FJ's Archer can be used to set body text. Also, almost every typewriter face is a slab serif.
+![Slab Serif Typefaces](https://github.com/sosolimited/Design-Handbook/blob/master/images/classification_slab.gif)    
+**Slab serif** typefaces are bold and decorative, introduced in the 19th century for use in advertising. Also referred to as Egyptian, these heavy, blocky typefaces don’t actually have anything to do with Egypt (interest in Egypt was just trendy at the time). The original slab serif types were designed to grab attention at large display sizes, but modern slabs like H&FJ's Archer can be used to set body text. Also, almost every typewriter face is a slab serif.    
 <br>
-![Humanist Sans Typefaces](https://github.com/sosolimited/Design-Handbook/blob/master/images/classification_humsans.gif)
-**Humanist sans-serif** typefaces, common in the 20th century, have humanist characteristics like lilting counters, titled stress and calligraphic variations in line weight. They have a friendlier, less-mechanical feel than other sans-serif faces. They are among the most legible of the sans faces for setting body copy.
+![Humanist Sans Typefaces](https://github.com/sosolimited/Design-Handbook/blob/master/images/classification_humsans.gif)  
+**Humanist sans-serif** typefaces, common in the 20th century, have humanist characteristics like lilting counters, titled stress and calligraphic variations in line weight. They have a friendlier, less-mechanical feel than other sans-serif faces. They are among the most legible of the sans faces for setting body copy.  
 <br>
-![Transitional Sans Typefaces](https://github.com/sosolimited/Design-Handbook/blob/master/images/classification_transsans.gif)
-**Transitional sans-serif** typefaces have a uniform, upright character. Created with an emphasis on simplicity and neutrality, these faces were the favorite choice of the Swiss Modernist designers in the 1950s and 60s. One of the most popular typefaces of the 20th century, the typeface Helvetica became a hallmark of the International Typographic Style. 
+![Transitional Sans Typefaces](https://github.com/sosolimited/Design-Handbook/blob/master/images/classification_transsans.gif)  
+**Transitional sans-serif** typefaces have a uniform, upright character. Created with an emphasis on simplicity and neutrality, these faces were the favorite choice of the Swiss Modernist designers in the 1950s and 60s. One of the most popular typefaces of the 20th century, the typeface Helvetica became a hallmark of the International Typographic Style.   
 <br>
-![Geometric Sans Typefaces](https://github.com/sosolimited/Design-Handbook/blob/master/images/classification_geosans.gif)
-**Geometric sans-serif** types, are based on geometric forms, like perfect circles and triangular joins. Emerging in Germany in the mid-1920s, the geometric sans was closely linked to architectural and industrial design ideas of the age, specifically the German art school Bauhaus. The starkness of these faces makes them great for headings, but lack of stroke contrast makes them less legible at small sizes. 
-<br>
+![Geometric Sans Typefaces](https://github.com/sosolimited/Design-Handbook/blob/master/images/classification_geosans.gif)  
+**Geometric sans-serif** types, are based on geometric forms, like perfect circles and triangular joins. Emerging in Germany in the mid-1920s, the geometric sans was closely linked to architectural and industrial design ideas of the age, specifically the German art school Bauhaus. The starkness of these faces makes them great for headings, but lack of stroke contrast makes them less legible at small sizes.   
+<br>  
 > <a href="https://www.youtube.com/watch?v=wOgIkxAfJsk" target="_blank">The History of Typography</a>    
 > ![VIDEO](https://github.com/sosolimited/Design-Handbook/blob/master/images/tag_video.png)   
 > A playful, 5-minute overview of type history and classification.
 
 # Combining typefaces 
-Have you ever wondered how a designer chooses two typefaces that will work together well in a composition? It isn’t an exact science, but there are some guidelines that can help you learn to pair typefaces. Douglas Bonneville of Smashing Magazine suggests these strategies:
-<br>
+Have you ever wondered how a designer chooses two typefaces that will work together well in a composition? It isn’t an exact science, but there are some guidelines that can help you learn to pair typefaces. Douglas Bonneville of Smashing Magazine suggests these strategies:  
+<br>  
 ![Combine a sans-serif with a serifs](https://github.com/sosolimited/Design-Handbook/blob/master/images/ct_combine-serif-with-sans-serif.png)  
 **Combine a sans-serif with a serif.** "By far the most popular principle for creating typeface combinations is to pair a sans serif header typeface with a serif body typeface. This is a classic combination, and it’s almost impossible to get wrong."   
 <br>
