@@ -103,11 +103,14 @@ Have you ever wondered how a designer chooses two typefaces that will work toget
 ![Contrast font weights](https://github.com/sosolimited/Design-Handbook/blob/master/images/ct_contrast-font-weights.png)  
 **Contrast font weights** "In addition to variations in size, make sure you are creating clear differences in font weights to help guide the reader’s eye around your design...On the right, we’ve set a Myriad Black above Minion, normal weight. It might be a bit heavy-handed but there is no confusion as to what the reader is supposed to look at first."  
 
-**Create variation in typographic color**  
+![Create variation in typographic color](https://github.com/sosolimited/Design-Handbook/blob/master/images/ct_create-different-typographic-colors.png)   
+**Create variation in typographic color** "Typographic color is the combined effect of the variations of font weight, size, stroke width, leading, kerning, and several other factors. One easy way to see typographic colors is to squint at a layout until you can’t read it anymore, but can still see the text in terms of its overall tonal value. If you squint at the examples below, you’ll notice that layout on the left bleeds into one undistinguished blob of text, ever so slightly more dense at the bottom. However, the layout on the right retains its visual hierarchy, even if you can’t read it."  
 
-**Don’t mix moods**  
+![Don’t mix moods](https://github.com/sosolimited/Design-Handbook/blob/master/images/ct_dont-mix-moods.png)  
+**Don’t mix moods** "On the right, we’ve given Souvenir a more willing playmate. Futura Bold has many personalities, but it’s more than willing to accommodate Souvenir for several reasons. First, both typefaces have high x-heights. Both typefaces have wide glyphs and very circular letter shapes. Both typefaces have a subtle but not overly-prominent quirkiness. Neither dominates the other. They both work, in this example, to create a fun and upbeat mood."  
 
-**Contrast distinct with neutral**  
+![Contrast distinct with neutral](https://github.com/sosolimited/Design-Handbook/blob/master/images/ct_contrast-distinct-with-neutral.png)  
+**Contrast distinct with neutral** " If one of your main typefaces has a lot of personality, you might need a secondary typeface to take on a neutral role."  
 
 ![Avoid combinations that are too disparate](https://github.com/sosolimited/Design-Handbook/blob/master/images/ct_avoid-disparate-font-combinations.png)  
 **Avoid combinations that are too disparate** "On the left, we have Antique Olive Nord — an extremely heavy font — paired with Garamond Narrow. The over-zealous contrast and its effects are apparent. In most cases, this extreme contrast goes beyond attention-getting and goes right to awkward. It doesn’t serve the message of the copy well."    
