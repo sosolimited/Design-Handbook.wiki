@@ -91,14 +91,24 @@ We further break down serif and sans-serif typefaces into classifications that a
 # Combining typefaces 
 Have you ever wondered how a designer chooses two typefaces that will work together well in a composition? It isn’t an exact science, but there are some guidelines that can help you learn to pair typefaces. Douglas Bonneville of Smashing Magazine suggests these strategies:
 
-**Combine a sans-serif with a serif**  
-**Avoid similar classifications**  
+![Combine a sans-serif with a serifs](https://github.com/sosolimited/Design-Handbook/blob/master/images/ct_combine-serif-with-sans-serif.png)  
+**Combine a sans-serif with a serif** "By far the most popular principle for creating typeface combinations is to pair a sans serif header typeface with a serif body typeface. This is a classic combination, and it’s almost impossible to get wrong."   
+
+![Avoid similar classifications](https://github.com/sosolimited/Design-Handbook/blob/master/images/ct_avoid-similar-categories2.png)
+**Avoid similar classifications** "Typefaces of the same classification, but from different typeface families, can easily create discord when combined. Their distinct personalities don’t play well off of each other and create a kind of typographic mud if careful attention is not paid."
+
 ![Assign distinct roles](https://github.com/sosolimited/Design-Handbook/blob/master/images/ct_assign-distinct-roles.png)  
 **Assign distinct roles.** "All in all, there are 4 fonts from 3 typefaces being used here, and they all pull together into a cohesive design, because each role assigned to a font is fixed and is very clearly defined in the typographic hierarchy. When in doubt, define!"  
-**Contrast font weights**  
+
+![Contrast font weights](https://github.com/sosolimited/Design-Handbook/blob/master/images/ct_contrast-font-weights.png)  
+**Contrast font weights** "In addition to variations in size, make sure you are creating clear differences in font weights to help guide the reader’s eye around your design...On the right, we’ve set a Myriad Black above Minion, normal weight. It might be a bit heavy-handed but there is no confusion as to what the reader is supposed to look at first."  
+
 **Create variation in typographic color**  
+
 **Don’t mix moods**  
+
 **Contrast distinct with neutral**  
+
 ![Avoid combinations that are too disparate](https://github.com/sosolimited/Design-Handbook/blob/master/images/ct_avoid-disparate-font-combinations.png)  
 **Avoid combinations that are too disparate** "On the left, we have Antique Olive Nord — an extremely heavy font — paired with Garamond Narrow. The over-zealous contrast and its effects are apparent. In most cases, this extreme contrast goes beyond attention-getting and goes right to awkward. It doesn’t serve the message of the copy well."    
 **Keep it simple — try just two typefaces**  
