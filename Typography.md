@@ -29,6 +29,10 @@ Both designers and developers should learn some basic terminology in order to ef
 > ![REFERENCE](https://github.com/sosolimited/Design-Handbook/blob/master/images/tag_reference.png)  
 > Fontshop has created an alphabetical glossary of type terms with a bit more practical knowledge of screen-based typography included.
 
+> _Extra Credit:_ <a href="http://www.fastcodesign.com/3028971/whats-the-difference-between-a-font-and-a-typeface" target="_blank">What's The Difference Between A Font And A Typeface?</a>  
+> ![ARTICLE](https://github.com/sosolimited/Design-Handbook/blob/master/images/tag_article.png)  
+> This little article describes the distinction between the terms ‘typeface’ and ‘font’ if you want to get real technical with your terminology.
+
 # Choosing a typeface  
 There are a lot of typefaces available on the interwebs, some free and some expensive, some good and some not-so-good. When choosing a quality font, look for consistency (unified design of characters), readability (typeface is legible at various sizes), and versatility (are there enough weights and styles for how you intend to use it).
 
@@ -46,6 +50,8 @@ Here’s a curated collection of some of the better free fonts on Google, as wel
 > ![COLLECTION](https://github.com/sosolimited/Design-Handbook/blob/master/images/tag_collection.png)  
 > A collection of Sosolimited’s favorite type foundries and distributors, all in one place. 
 
+There are also some great tools available on the web to help you navigate font selection. The sites below help you to identify typefaces and envision how they might look in your design work:  
+
 > <a href="https://chrome.google.com/webstore/detail/whatfont/jabopobgcpjmedljpbcaablpmlmfcogm" target="_blank">WhatFont Chrome Web Extension</a>  
 > ![TOOL](https://github.com/sosolimited/Design-Handbook/blob/master/images/tag_tool.png)  
 > This Chrome extension instantly detects the web font in use wherever you hover your mouse. Install it, restart your browser, then check out a few of your favorite websites to see what fonts they’re using.
@@ -54,9 +60,9 @@ Here’s a curated collection of some of the better free fonts on Google, as wel
 > ![TOOL](https://github.com/sosolimited/Design-Handbook/blob/master/images/tag_tool.png)  
 > Online application for quickly displaying previews of any text with the fonts installed on your computer.  
 
-> _Extra Credit:_ <a href="http://www.fastcodesign.com/3028971/whats-the-difference-between-a-font-and-a-typeface" target="_blank">What's The Difference Between A Font And A Typeface?</a>  
-> ![ARTICLE](https://github.com/sosolimited/Design-Handbook/blob/master/images/tag_article.png)  
-> This little article describes the distinction between the terms ‘typeface’ and ‘font’ if you want to get real technical with your terminology.
+> <a href="http://fontsinuse.com/" target="_blank">Fonts In Use</a>  
+> ![WEBSITE](https://github.com/sosolimited/Design-Handbook/blob/master/images/tag_website.png)  
+> _Fonts In Use_ is a public archive of typography indexed by typeface, format, and industry. This is a great way to see how designers use fonts in all sorts of applications.
 
 # Typeface classification   
 Designers classify typefaces in different ways, but there are generally 3 main categories that all faces can fit into or span: serif, sans-serif, and display. 
