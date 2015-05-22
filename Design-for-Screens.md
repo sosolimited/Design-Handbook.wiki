@@ -19,7 +19,10 @@ In order for anything to appear on your screen, your computer has to encode and 
 > This article describes the evolution of text encoding for screens, from ASCII and code pages to Unicode. Dig deep into the differences between UTF-8 and UTF-7. Get ready to get real technical real fast.  
 
 ### Evaluating type for different screen resolutions  
-The same typeface can look wildly different on different computers, different web browsers—even at different sizes in a single window. Much of this inconsistency can be attributed to the way the system rasterizes a font for display. 
+The same typeface can look wildly different on different computers, different web browsers—even at different sizes in a single window. Much of this inconsistency can be attributed to the way the system rasterizes a font for display.  
+<br>
+![Font rasterization strategies](https://github.com/sosolimited/Design-Handbook/blob/master/images/rasterization-strategies.png)  
+Vector outlines, black and white bitmap, and anti-aliased (Image from <a href="http://www.smashingmagazine.com/2012/04/24/a-closer-look-at-font-rendering/" target="_blank">A Closer Look At Font Rendering</a> By Tim Ahrens).  
 
 Font files are designed as vector outlines of letters. When a system displays a font, that precise, ideal vector shape has to be expressed in a coarser grid of pixels, slave to the resolution of the display. If we lived in a world of only super-high-res screens, all fonts would render consistently. But we don’t.
 
@@ -41,7 +44,7 @@ So, what can you do to ensure your typography looks great on many screens/browse
 > ![ARTICLE](https://github.com/sosolimited/Design-Handbook/blob/master/images/tag_article.png)  
 > This article on Smashing Magazine offers an even deeper look at the control you have over the way a font renders, whether it be in a Firefox browser running on a PC or in your Photoshop documents on your Mac. Learn about the differences in anti-aliasing technologies for HTML, images and sIFR. 
 
-<br>  
+<br>
 The options for good typography become much more limited when designing content for very low resolution screens. Anti-aliasing often produced poor results when setting text at small sizes or on very-low res screens, as the addition of semi-transparent “smoothing” pixels makes the type look fuzzy at that scale. Bitmap fonts, originally designed for early screen technologies in the 80s, consist of a matrix of pixels that is redrawn for each weight and size variation of each glyph to lock to the screen’s pixel grid. 
  
 <br>
