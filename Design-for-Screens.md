@@ -8,11 +8,11 @@ This lesson is divided into 3 main sections: Type, Image, and Workflow. It’s c
 # Type  
 Great strides have been made in the past 10 years to improve the quality of type on screen. From web-optimized hinting to better anti-aliasing and display modes, typography on the web and beyond is becoming more and more controllable. This section dives deep into the nuances of setting type on screen, beginning with a look back at the history of text encoding and font rendering. 
 
-### Text Encoding  
-<br>  
-![Unicode Symbols](https://github.com/sosolimited/Design-Handbook/blob/master/images/unicode-symbols.png)    
+### Text Encoding      
 
-In order for anything to appear on your screen, your computer has to encode and decode the file. When working with text, we use standardized character sets and encoding methods to that the original characters are displayed properly, whether they be letters, numbers, punctuation, or symbols. For example the Unicode encoding method assigns each character a unique code point that the computer can understand. When a browser, editor, or OS opens a file, it needs to know the encoding system used in order to decode the binary stream and map the font to the correct character. 
+In order for anything to appear on your screen, your computer has to encode and decode the file. When working with text, we use standardized character sets and encoding methods to that the original characters are displayed properly, whether they be letters, numbers, punctuation, or symbols. For example the Unicode encoding method assigns each character a unique code point that the computer can understand. When a browser, editor, or OS opens a file, it needs to know the encoding system used in order to decode the binary stream and map the font to the correct character.   
+<br>
+![Unicode Symbols](https://github.com/sosolimited/Design-Handbook/blob/master/images/unicode-symbols.png)
 
 > <a href="http://betterexplained.com/articles/unicode/" target="_blank"> Unicode and You </a>   
 > ![ARTICLE](https://github.com/sosolimited/Design-Handbook/blob/master/images/tag_article.png)    
