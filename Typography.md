@@ -50,6 +50,10 @@ Here’s a curated collection of some of the better free fonts on Google, as wel
 > ![TOOL](https://github.com/sosolimited/Design-Handbook/blob/master/images/tag_tool.png)  
 > This Chrome extension instantly detects the web font in use wherever you hover your mouse. Install it, restart your browser, then check out a few of your favorite websites to see what fonts they’re using.
 
+> <a href="http://wordmark.it/" target="_blank">Wordmark</a>  
+> ![TOOL](https://github.com/sosolimited/Design-Handbook/blob/master/images/tag_tool.png)  
+> Online application for quickly displaying previews of any text with the fonts installed on your computer.  
+
 > _Extra Credit:_ <a href="http://www.fastcodesign.com/3028971/whats-the-difference-between-a-font-and-a-typeface" target="_blank">What's The Difference Between A Font And A Typeface?</a>  
 > ![ARTICLE](https://github.com/sosolimited/Design-Handbook/blob/master/images/tag_article.png)  
 > This little article describes the distinction between the terms ‘typeface’ and ‘font’ if you want to get real technical with your terminology.
