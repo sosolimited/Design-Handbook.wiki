@@ -36,7 +36,10 @@ So, what can you do to ensure your typography looks great on many screens/browse
 > This article on Smashing Magazine offers an even deeper look at the control you have over the way a font renders, whether it be in a Firefox browser running on a PC or in your Photoshop documents on your Mac. Learn about the differences in anti-aliasing technologies for HTML, images and sIFR. 
 
 The options for good typography become much more limited when designing content for very low resolution screens. Anti-aliasing often produced poor results when setting text at small sizes or on very-low res screens, as the addition of semi-transparent “smoothing” pixels makes the type look fuzzy at that scale. Bitmap fonts, originally designed for early screen technologies in the 80s, consist of a matrix of pixels that is redrawn for each weight and size variation of each glyph to lock to the screen’s pixel grid. 
-
+<br>
+![Innovation Clock](https://github.com/sosolimited/Design-Handbook/blob/master/images/biomed.JPG)  
+Sosolimited's Innovation Clock at 650 Kendall Sq uses both a bitmapped, pixel map typeface for the body copy and an anti-aliased font for the large display face.   
+<br>
 > <a href="http://www.emigre.com/EFfeature.php?di=101" target="_blank">Lo-res font</a>   
 > ![TOOL](https://github.com/sosolimited/Design-Handbook/blob/master/images/tag_tool.png)    
 > The Lo-res font from Emigre’s Zuzana Licko is a coarse bitmap font with many weights and sizes. From the Emigre website: “In order to achieve perfect pixel control at small sizes, bitmap designs incorporate the pixels in their structure. The result is that the pixels remain apparent when the fonts are scaled to other sizes. (Their apparent resolution does not increase as the resolution of the output device is increased, for example, from video display to a printed page.) Therefore, each bitmap design is tied to a resolution.”   
