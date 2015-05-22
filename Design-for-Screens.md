@@ -40,6 +40,7 @@ So, what can you do to ensure your typography looks great on many screens/browse
 > Extra Credit: <a href="http://www.smashingmagazine.com/2009/11/02/the-ails-of-typographic-anti-aliasing/" target="_blank">The Ails of Typographic Anti-aliasing</a>    
 > ![ARTICLE](https://github.com/sosolimited/Design-Handbook/blob/master/images/tag_article.png)  
 > This article on Smashing Magazine offers an even deeper look at the control you have over the way a font renders, whether it be in a Firefox browser running on a PC or in your Photoshop documents on your Mac. Learn about the differences in anti-aliasing technologies for HTML, images and sIFR. 
+
 <br>  
 The options for good typography become much more limited when designing content for very low resolution screens. Anti-aliasing often produced poor results when setting text at small sizes or on very-low res screens, as the addition of semi-transparent “smoothing” pixels makes the type look fuzzy at that scale. Bitmap fonts, originally designed for early screen technologies in the 80s, consist of a matrix of pixels that is redrawn for each weight and size variation of each glyph to lock to the screen’s pixel grid. 
  
