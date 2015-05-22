@@ -93,7 +93,7 @@ We further break down serif and sans-serif typefaces into classifications that a
 > A playful, 5-minute overview of type history and classification.
 
 # Combining typefaces 
-Have you ever wondered how a designer chooses two typefaces that will work together well in a composition? It isn’t an exact science, but there are some guidelines that can help you learn to pair typefaces. Douglas Bonneville of Smashing Magazine suggests these strategies:  
+Have you ever wondered how a designer chooses two typefaces that will work together well in a composition? It isn’t an exact science, but there are some guidelines that can help you learn to pair typefaces. Douglas Bonneville of Smashing Magazine suggests these strategies (the following images and text are from <a href="http://www.smashingmagazine.com/2010/11/04/best-practices-of-combining-typefaces/" target="_blank">Best Practices of Combining Typefaces</a>):  
 <br>  
 ![Combine a sans-serif with a serifs](https://github.com/sosolimited/Design-Handbook/blob/master/images/ct_combine-serif-with-sans-serif.png)  
 **Combine a sans-serif with a serif.** "By far the most popular principle for creating typeface combinations is to pair a sans serif header typeface with a serif body typeface. This is a classic combination, and it’s almost impossible to get wrong."   
