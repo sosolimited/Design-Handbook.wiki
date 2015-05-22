@@ -7,6 +7,8 @@ This lesson is divided into 3 main sections: Type, Image, and Workflow. It’s c
 
 # Type  
 Great strides have been made in the past 10 years to improve the quality of type on screen. From web-optimized hinting to better anti-aliasing and display modes, typography on the web and beyond is becoming more and more controllable. This section dives deep into the nuances of setting type on screen, beginning with a look back at the history of text encoding and font rendering. 
+<br>  
+![Unicode Symbols](https://github.com/sosolimited/Design-Handbook/blob/master/images/unicode-symbols.jpg)  
 
 > <a href="http://betterexplained.com/articles/unicode/" target="_blank"> Unicode and You </a>   
 > ![ARTICLE](https://github.com/sosolimited/Design-Handbook/blob/master/images/tag_article.png)    
