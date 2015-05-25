@@ -75,7 +75,7 @@ Setting beautiful type on screen is a challenge. Typography is all about the det
 
 # Image
 
-> <a href="http://www.sitepoint.com/gif-jpg-png-whats-difference/" target="_blank">GIF, JPG and PNG: What’s the Difference</a>  
+> <a href="http://www.sitepoint.com/gif-jpg-png-whats-difference/" target="_blank">GIF, JPG and PNG: What’s the Difference?</a>  
 > ![ARTICLE](https://github.com/sosolimited/Design-Handbook/blob/master/images/tag_article.png)  
 > This article by designer James George explains and illustrates the difference between the commonly used image formats GIF, JPG, and PNG.  
 
@@ -97,7 +97,7 @@ Most professional designers currently use Adobe creative software. The Creative 
 * **Illustrator:** vector graphics and illustration, diagramming information architecture or wireframes, creating scalable assets and layouts
 * **InDesign:** page design and layout for print and digital publishing, multi-page projects, nuanced typography, linking images from other programs without turning them into pixels 
 
-> <a href="http://www.companyfolders.com/blog/adobe-illustrator-vs-photoshop-vs-indesign-print-design-guide" target="_blank>Photoshop vs. Illustrator vs. InDesign</a>  
+> <a href="http://www.companyfolders.com/blog/adobe-illustrator-vs-photoshop-vs-indesign-print-design-guide" target="_blank">Photoshop vs. Illustrator vs. InDesign</a>  
 > ![ARTICLE](https://github.com/sosolimited/Design-Handbook/blob/master/images/tag_article.png)  
 > This blog post compares the "big three" of the Adobe Creative Suite: Photoshop, Illustrator, and Indesign. Learn the strengths and weaknesses of each to better determine which program to use to accomplish certain design tasks.  
 
