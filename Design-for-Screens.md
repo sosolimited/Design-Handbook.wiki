@@ -75,7 +75,7 @@ Setting beautiful type on screen is a challenge. Typography is all about the det
 
 # Image
 
-> <a href="http://www.sitepoint.com/gif-jpg-png-whats-difference/" target="_blank">GIF, JPG and PNG – What’s the Difference?</a>  
+> <a href="http://www.sitepoint.com/gif-jpg-png-whats-difference/" target="_blank">GIF, JPG and PNG: What’s the Difference</a>  
 > ![ARTICLE](https://github.com/sosolimited/Design-Handbook/blob/master/images/tag_article.png)  
 > This article by designer James George explains and illustrates the difference between the commonly used image formats GIF, JPG, and PNG.  
 
