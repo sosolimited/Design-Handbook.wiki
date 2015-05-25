@@ -6,7 +6,7 @@ This lesson is divided into 3 main sections: Type, Image, and Workflow. It’s c
 > [Workflow] (#workflow)     
 
 # Type  
-Great strides have been made in the past 10 years to improve the quality of type on screen. From web-optimized hinting to better anti-aliasing and display modes, typography on the web and beyond is becoming more and more controllable. This section dives deep into the nuances of setting type on screen, beginning with a look back at the history of text encoding and font rendering. 
+From web-optimized hinting to better anti-aliasing and display modes, typography on the web and beyond is becoming more and controllable and nuanced. This section dives deep into typographic considerations for screen-based media, beginning with a look back at the evolution of text encoding and font rendering. 
 
 ### Text Encoding      
 
