@@ -75,7 +75,11 @@ Setting beautiful type on screen is a challenge. Typography is all about the det
 
 # Image
 
-With a vast sea of screens and devices that each have unique resolutions, ratios, and display capabilities, navigating the options of image file types, sizes, and settings can be tricky. Luckily, a lot of people have come up against these issues before and offer a huge knowledge base 
+This section covers basics and best practices for formatting different types of images and graphics to be rendered on screen.  
+
+### Image file types
+
+Gaining an understanding of the differences between image file types will help you choose the best format to export your graphics. Each file type is a bit different; PNGs allow complex transparency with semi-transparent pixels, JPGs are good for photographs and complex color, GIFs produce highly optimized simple graphics, and SVGs are scalable vector files. Learn more about the settings for each image type and check out examples at these links.
 
 > <a href="http://www.sitepoint.com/gif-jpg-png-whats-difference/" target="_blank">GIF, JPG and PNG: What’s the Difference?</a>  
 > ![ARTICLE](https://github.com/sosolimited/Design-Handbook/blob/master/images/tag_article.png)  
@@ -84,6 +88,10 @@ With a vast sea of screens and devices that each have unique resolutions, ratios
 > <a href="http://webdesign.tutsplus.com/articles/getting-started-with-scalable-vector-graphics-svg--webdesign-7515" target="_blank">Getting Started With Scalable Vector Graphics (SVG)</a>  
 > ![TUTORIAL](https://github.com/sosolimited/Design-Handbook/blob/master/images/tag_tutorial.png)   
 > The SVG image format is an XML-based vector image format for 2D graphics with support for interactivity and animation. SVG images can be drawn and edited either in a text editor or in a vector graphics editor like Illustrator. Because SVG files store vector outline, fill, and effect data programmatically, these files are lightweight, resolution-independent, scaleable, and animatable. SVGs can be used in HTML, C++, Processing, and other code languages.
+
+### Image Resolution
+
+With a vast sea of screens and devices that each have unique resolutions, ratios, and display capabilities, navigating the options of image file types, sizes, and settings can be tricky. Luckily, a lot of people have come up against these issues before and offer a huge knowledge base 
    
 > <a href="http://sebastien-gabriel.com/designers-guide-to-dpi/" target="_blank">Designer’s Guide to DPI</a>     
 > ![REFERENCE](https://github.com/sosolimited/Design-Handbook/blob/master/images/tag_reference.png)   
