@@ -2,8 +2,8 @@ This lesson is divided into 3 main sections: Type, Image, and Workflow. It’s c
 
 > **Contents**  
 > [Type](#type)  
-> Image (#image)  
-> Workflow (#workflow)     
+> [Image] (#image)  
+> [Workflow] (#workflow)     
 
 # Type  
 Great strides have been made in the past 10 years to improve the quality of type on screen. From web-optimized hinting to better anti-aliasing and display modes, typography on the web and beyond is becoming more and more controllable. This section dives deep into the nuances of setting type on screen, beginning with a look back at the history of text encoding and font rendering. 
@@ -75,6 +75,65 @@ Setting beautiful type on screen is a challenge. Typography is all about the det
 
 # Image
 
+> <a href="http://www.sitepoint.com/gif-jpg-png-whats-difference/" target="_blank">GIF, JPG and PNG – What’s the Difference?</a>  
+> ![ARTICLE](https://github.com/sosolimited/Design-Handbook/blob/master/images/tag_article.png)  
+> This article by designer James George explains and illustrates the difference between the commonly used image formats GIF, JPG, and PNG.  
 
+> <a href="http://sebastien-gabriel.com/designers-guide-to-dpi/" target="_blank">Designer’s Guide to DPI</a>     
+> ![RESOURCE](https://github.com/sosolimited/Design-Handbook/blob/master/images/tag_resource.png)   
+> In this resource, Sebastien Gabriel provides a thorough introduction to DPI, or dots per inch, the measure of pixel density for screens. He goes into detail about preparing graphics for cross-platform experiences, including specifics about iOS, Android, and Mac.  
+
+> <a href="http://www.smashingmagazine.com/2014/10/15/create-assets-for-multiple-scale-factors/" target="_blank">Ready For Retina HD: Create Pixel-Perfect Assets For Multiple Scale Factors</a>   
+> ![TUTORIAL](https://github.com/sosolimited/Design-Handbook/blob/master/images/tag_tutorial.png)  
+This tutorial from Smashing Magazine takes you step-by-step through the process of creating pixel-perfect assets in Photoshop that scale up and down gracefully for different screen resolutions.  
 
 # Workflow
+
+###Software
+
+Overview and choosing the right tool
+
+Photoshop vs. Illustrator vs. InDesign
+
+###Software Tutorials
+
+The following are links to a few hand-selected software-specific tutorials and tools. Whether you are a seasoned Adobe pro or a dabbling novice, you are sure to pick up a few tips that have the potential to greatly increase your efficiency.  
+
+> Photoshop: <a href="http://www.smashingmagazine.com/2011/11/23/exporting-from-photoshop/" target="_blank">Exporting From Photoshop</a>  
+> ![TUTORIAL](https://github.com/sosolimited/Design-Handbook/blob/master/images/tag_tutorial.png)  
+> Marc Edwards walks you through some excellent workflows for efficiently exporting assets from Photoshop. Learn how to use the “copy merged,” “export layers to files,” and “sliced sprite sheet” methods.  
+
+> Photoshop: <a href="https://helpx.adobe.com/photoshop/using/layer-comps.html" target="_blank">Layer Comps</a>  
+> ![TUTORIAL](https://github.com/sosolimited/Design-Handbook/blob/master/images/tag_tutorial.png)  
+> Layer comps allow you to save snapshots of the state of layers in the layer panel, including visibility, positioning, and effects. They are great for managing multiple design iterations in one document. Layer comps are also useful for saving and organizing interactive or hover states that can be easily accessed by collaborators.  
+
+> Illustrator: <a href="https://helpx.adobe.com/illustrator/how-to/work-with-artboards.html" target="_blank">How to Work with Artboards</a>  
+> ![VIDEO](https://github.com/sosolimited/Design-Handbook/blob/master/images/tag_video.png)  
+> This basic 4-minute tutorial from Adobe teaches you how to create, labels, and manage artboards in Illustrator.  
+
+> Illustrator: <a href="https://helpx.adobe.com/illustrator/how-to/save-export-for-output.html?set=illustrator--get-started--essential-beginners" target="_blank">How to Save a File for Output</a>  
+> ![VIDEO](https://github.com/sosolimited/Design-Handbook/blob/master/images/tag_video.png)  
+> This 3 minute video walks through exporting Illustrator documents to different file formats.  
+
+> Illustrator: <a href="https://gist.github.com/TomByrne/7816376" target="_blank">MultiExporter.jsx</a>  
+> ![TOOL](https://github.com/sosolimited/Design-Handbook/blob/master/images/tag_tool.png)  
+> This useful little script from Tom Byrne lets you export multiple artboards or layers to separate files (PNG8 / PNG24 / EPS / PDF / SVG / JPG / FXG). with the names you have assigned them. When you export artboards with Illustrator’s default export option, Illustrator prepends the filename of the Illustrator doc in all of the files you have exported. The multi-exporter script allows you to export artboards as just artboardname.jpg instead of filename_artboardname.jpg.  
+
+
+### Collaboration
+
+Designers and developers often have very different knowledge bases and terminology. Here are some resources to help bridge the gap:  
+
+> <a href="http://mattgemmell.com/how-designers-can-help-developers/" target="_blank">How Designers Can Help Developers</a>  
+> ![ARTICLE](https://github.com/sosolimited/Design-Handbook/blob/master/images/tag_article.png)  
+> Matt Gemmell provides excellent tips to designers for collaborating smoothly and effectively with developers. If you are a developer, this article can help you figure out how to request what you need from a designer to make the transition from design to code go seamlessly.  
+
+> <a href="https://www.specctr.com/" target="_blank">Specctr</a>  
+> ![TOOL](https://github.com/sosolimited/Design-Handbook/blob/master/images/tag_tool.png)  
+> Generates specs and blueprints from your design files (walkthrough of features here).  
+
+### Prototyping
+
+Invision
+TOOL
+Invision is a powerful design prototyping tool for web and mobile interaction design. It’s a great way to walk through design flats with a client or collaborator and quickly mock up interactivity.
