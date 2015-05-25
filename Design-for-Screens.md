@@ -75,8 +75,6 @@ Setting beautiful type on screen is a challenge. Typography is all about the det
 
 # Image
 
-This section covers basics and best practices for formatting different types of images and graphics to be rendered on screen.  
-
 ### Image file types
 
 Gaining an understanding of the differences between image file types will help you choose the best format to export your graphics. Each file type is a bit different; PNGs allow complex transparency with semi-transparent pixels, JPGs are good for photographs and complex color, GIFs produce highly optimized simple graphics, and SVGs are scalable vector files. Learn more about the settings for each image type and check out examples at these links.
