@@ -184,7 +184,7 @@ Here are a few recommended books and resources to check out if you’d like to c
 
 <a href="http://www.amazon.com/The-Elements-Typographic-Style-Anniversary/dp/0881792128/ref=pd_sim_b_3?ie=UTF8&refRID=027K2D9WYEXDNBERR392" target="_blank">The Elements of Typographic Style</a> by Robert Bringhurst  
 <a href="http://www.amazon.com/A-Type-Primer-2nd-Edition/dp/0205066445/ref=pd_sim_b_13?ie=UTF8&refRID=01KRSBABE8YR0HNKPACW" target="_blank">A Type Primer</a> by John Kane  
-<a href="http://www.amazon.com/Thinking-Type-2nd-revised-expanded/dp/1568989695" target="_blank">Thinking With Type"</a> by Ellen Lupton  
+<a href="http://www.amazon.com/Thinking-Type-2nd-revised-expanded/dp/1568989695" target="_blank">Thinking With Type</a> by Ellen Lupton  
 <a href="http://www.thinkingwithtype.com/misc/Type_Basics.pdf" target="_blank">Type Basics</a> (pdf presentation created by Ellen Lupton)  
 <a href="https://hackdesign.org/lessons/#typography" target="_blank">Hack Design Lessons on Typography</a> (free self-paced lessons)
 
