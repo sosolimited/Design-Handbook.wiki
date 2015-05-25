@@ -91,9 +91,15 @@ This tutorial from Smashing Magazine takes you step-by-step through the process 
 
 ###Software
 
-Overview and choosing the right tool
+Most professional designers currently use Adobe creative software. The Creative Cloud, Adobe's monthly-rate subscription service, gives you access to over 30 desktop and mobile apps for creative work, from layout to video editing to sound engineering and more. Of the entire suite of software, the three core applications that are essential to modern design workflows are Photoshop, Illustrator, and InDesign. Here is a quick breakdown of their major uses:
 
-Photoshop vs. Illustrator vs. InDesign
+* Photoshop: image editing and compositing, basic illustration, user interface designs, web pages, animated gifs
+* Illustrator: vector graphics and illustration, diagramming information architecture or wireframes, creating scalable assets and layouts
+* InDesign: page design and layout for print and digital publishing, multi-page projects, nuanced typography, linking images from other programs without turning them into pixels 
+
+> <a href="http://www.companyfolders.com/blog/adobe-illustrator-vs-photoshop-vs-indesign-print-design-guide" target="_blank>Photoshop vs. Illustrator vs. InDesign</a>  
+> ![ARTICLE](https://github.com/sosolimited/Design-Handbook/blob/master/images/tag_article.png)  
+> This blog post compares the "big three" of the Adobe Creative Suite: Photoshop, Illustrator, and Indesign. Learn the strengths and weaknesses of each to better determine which program to use to accomplish certain design tasks.  
 
 ###Software Tutorials
 
