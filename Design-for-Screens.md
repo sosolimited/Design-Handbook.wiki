@@ -80,7 +80,7 @@ Setting beautiful type on screen is a challenge. Typography is all about the det
 > This article by designer James George explains and illustrates the difference between the commonly used image formats GIF, JPG, and PNG.  
 
 > <a href="http://sebastien-gabriel.com/designers-guide-to-dpi/" target="_blank">Designer’s Guide to DPI</a>     
-> ![RESOURCE](https://github.com/sosolimited/Design-Handbook/blob/master/images/tag_resource.png)   
+> ![REFERENCE](https://github.com/sosolimited/Design-Handbook/blob/master/images/tag_reference.png)   
 > In this resource, Sebastien Gabriel provides a thorough introduction to DPI, or dots per inch, the measure of pixel density for screens. He goes into detail about preparing graphics for cross-platform experiences, including specifics about iOS, Android, and Mac.  
 
 > <a href="http://www.smashingmagazine.com/2014/10/15/create-assets-for-multiple-scale-factors/" target="_blank">Ready For Retina HD: Create Pixel-Perfect Assets For Multiple Scale Factors</a>   
@@ -134,6 +134,6 @@ Designers and developers often have very different knowledge bases and terminolo
 
 ### Prototyping
 
-Invision
-TOOL
-Invision is a powerful design prototyping tool for web and mobile interaction design. It’s a great way to walk through design flats with a client or collaborator and quickly mock up interactivity.
+> <a href="http://www.invisionapp.com/" target="_blank">Invision</a>  
+> ![TOOL](https://github.com/sosolimited/Design-Handbook/blob/master/images/tag_tool.png)  
+> Invision is a powerful design prototyping tool for web and mobile interaction design. It’s a great way to walk through design flats with a client or collaborator and quickly mock up interactivity.  
