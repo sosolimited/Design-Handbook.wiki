@@ -1,4 +1,6 @@
-This lesson is divided into 3 main sections: Type, Image, and Workflow. It’s chock full of great tools and references for creating pixel-perfect, typographically-excellent designs while improving your process and efficiency. 
+This lesson introduces concepts and methods for applying design principles to a variety of screen-based media, beginning with a practical understanding of how text and graphics are rendered on screen. It’s full of great tools and references for creating pixel-perfect, typographically-excellent designs while improving your process and efficiency. 
+
+The lesson is divided into 3 main sections: Type, Image, and Workflow. The "Type" section explains text encoding and type rasterization, offering best practices for achieving stellar, nuanced typography on screen. The "Image" portion discusses file formats and resolution considerations to help you make the most effective use of digital imagery in your work. And finally, "Workflow" tale a practical approach to understanding design software and how to best collaborate and prototype your work, with lots of tools, tutorials, and advice.
 
 > **Contents**  
 > [Type](#type)  
