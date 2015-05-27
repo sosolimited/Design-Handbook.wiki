@@ -157,8 +157,8 @@ A prototype is an early sample, model, or release of a design built to test a co
 
 Depending on the type of project and the tools at your disposal, a prototype can have varying stages of polish. An interface can be prototyped through scanned paper sketches, linked pdfs, slideshows, clickable wireframes, video — really anything that simulates the intended processes or concepts and gets the point across. Here are some helpful tools and ideas for jumpstarting the prototyping process.
 
-> <a href http://www.cooper.com/prototyping-tools" target="_blank">Prototyping Tools</a>
-> [COLLECTION](https://github.com/sosolimited/Design-Handbook/blob/master/images/tag_collection.png)  
+> <a href http://www.cooper.com/prototyping-tools" target="_blank">Prototyping Tools</a>  
+> ![COLLECTION](https://github.com/sosolimited/Design-Handbook/blob/master/images/tag_collection.png)  
 > This resource from the San Francisco design and strategy firm Cooper rates, reviews, and compares digital prototyping tools, mainly for web, desktop, and mobile design. A control panel of filters allows you to quickly find the best tool to suit the needs of a specific project, and selecting any of the products takes you to a list of pros and cons.
 
 > <a href="http://www.invisionapp.com/" target="_blank">Invision</a>  
