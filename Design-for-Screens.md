@@ -153,6 +153,14 @@ Designers and developers often have very different knowledge bases and terminolo
 
 ### Prototyping
 
+A prototype is an early sample, model, or release of a design built to test a concept. Prototyping is a valuable part of the design process, providing a fast and often low-cost way to you communicate your concepts to clients and collaborators. They help you test your thinking early as you rapidly turn an idea into a tangible model, identifying flaws and strengths of your approach before you've invested time and resources on full-on production. Prototyping also becomes a way to focus on user experience and gain valuable insights by having others interact with and critique your work.
+
+Depending on the type of project and the tools at your disposal, a prototype can have varying stages of polish. An interface can be prototyped through scanned paper sketches, linked pdfs, slideshows, clickable wireframes, video — really anything that simulates the intended processes or concepts and gets the point across. Here are some helpful tools and ideas for jumpstarting the prototyping process.
+
+> <a href http://www.cooper.com/prototyping-tools" target="_blank">Prototyping Tools</a>
+> [COLLECTION](https://github.com/sosolimited/Design-Handbook/blob/master/images/tag_collection.png)  
+> This resource from the San Francisco design and strategy firm Cooper rates, reviews, and compares digital prototyping tools, mainly for web, desktop, and mobile design. A control panel of filters allows you to quickly find the best tool to suit the needs of a specific project, and selecting any of the products takes you to a list of pros and cons.
+
 > <a href="http://www.invisionapp.com/" target="_blank">Invision</a>  
 > ![TOOL](https://github.com/sosolimited/Design-Handbook/blob/master/images/tag_tool.png)  
 > Invision is a powerful design prototyping tool for web and mobile interaction design. It’s a great way to walk through design flats with a client or collaborator and quickly mock up interactivity. 
