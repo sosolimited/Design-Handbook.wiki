@@ -165,4 +165,11 @@ Depending on the type of project and the tools at your disposal, a prototype can
 > ![TOOL](https://github.com/sosolimited/Design-Handbook/blob/master/images/tag_tool.png)  
 > Invision is a collaborative click-through prototyping tool for web and mobile interaction design. It’s a great way to walk through design flats with a client or collaborator and quickly mock up interactivity for user testing. 
 
+> <a href="https://github.com/koenbok/Framer" target="_blank">Framer.js</a> and <a href="http://framerjs.com/" target="_blank">Framer Studio</a>
+> ![TOOL](https://github.com/sosolimited/Design-Handbook/blob/master/images/tag_tool.png) 
+> Framer.js is a very robust open source JavaScript framework for interaction and animation prototypes, complete with filters, spring physics, 3D effects and more. Framer Studio is the prototyping app from the same creators, which includes instant visual feedback within the interface. Both versions allow you to import Photoshop and Sketch files. These tools allow you to create high-fidelity mockups that look, feels, and behave like the real thing, at least on the front end.
+
+# Going Further
+
+What other lessons would you like to see in the Soso Design Handbook? Email info@sosolimited.com with your suggestions.
  
