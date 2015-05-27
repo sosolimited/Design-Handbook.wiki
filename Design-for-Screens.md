@@ -163,6 +163,6 @@ Depending on the type of project and the tools at your disposal, a prototype can
 
 > <a href="http://www.invisionapp.com/" target="_blank">Invision</a>  
 > ![TOOL](https://github.com/sosolimited/Design-Handbook/blob/master/images/tag_tool.png)  
-> Invision is a powerful design prototyping tool for web and mobile interaction design. It’s a great way to walk through design flats with a client or collaborator and quickly mock up interactivity. 
+> Invision is a collaborative click-through prototyping tool for web and mobile interaction design. It’s a great way to walk through design flats with a client or collaborator and quickly mock up interactivity for user testing. 
 
  
