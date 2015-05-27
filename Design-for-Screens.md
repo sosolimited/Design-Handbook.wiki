@@ -161,6 +161,10 @@ Depending on the type of project and the tools at your disposal, a prototype can
 > ![COLLECTION](https://github.com/sosolimited/Design-Handbook/blob/master/images/tag_collection.png)  
 > This resource from the San Francisco design and strategy firm Cooper rates, reviews, and compares digital prototyping tools, mainly for web, desktop, and mobile design. A control panel of filters allows you to quickly find the best tool to suit the needs of a specific project, and selecting any of the products takes you to a list of pros and cons.
 
+> <a href="https://balsamiq.com/" target="_blank">Balsamiq Mockups</a>  
+> ![TOOL](https://github.com/sosolimited/Design-Handbook/blob/master/images/tag_tool.png)   
+> Balsamiq Mockups is a rapid wireframing tool with a drag-and-drop interface and lots of preloaded UI elements. It produces barebones wireframes with simple interactivity to help you focus on the content and organization of the design instead of the aesthetics.
+
 > <a href="http://www.invisionapp.com/" target="_blank">Invision</a>  
 > ![TOOL](https://github.com/sosolimited/Design-Handbook/blob/master/images/tag_tool.png)  
 > Invision is a collaborative click-through prototyping tool for web and mobile interaction design. It’s a great way to walk through design flats with a client or collaborator and quickly mock up interactivity for user testing. 
