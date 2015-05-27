@@ -2,7 +2,7 @@
 
 The Design Handbook aims to establish a shared language and base of knowledge about design so that designers and developers can effectively understand, communicate about, and implement excellent designs together. We will cover many foundational design principles with a particular focus on how to apply them to screen-based media.
 
-The Handbook curates the most useful design resources, tutorials, videos, and games available on the web into digestible and focused lessons. Follow the lessons in sequence to build a strong foundational knowledge of design, or refer to specific links when you need a refresher.
+This resource curates useful design articles, tutorials, videos, and games available on the web into digestible and focused lessons. Follow the lessons in sequence to build a strong foundational knowledge of design, or refer to specific links when you need a refresher.
 
 ## Lessons
 **[01. Typography](https://github.com/sosolimited/Design-Handbook/wiki/Typography)**  
