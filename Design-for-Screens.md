@@ -6,7 +6,6 @@ This lesson is divided into 3 main sections: Type, Image, and Workflow. It’s c
 > [Workflow] (#workflow)     
 
 # Type  
-From web-optimized hinting to better anti-aliasing and display modes, typography on the web and beyond is becoming more and controllable and nuanced. This section dives deep into typographic considerations for screen-based media, beginning with a look back at the evolution of text encoding and font rendering. 
 
 ### Text Encoding      
 
