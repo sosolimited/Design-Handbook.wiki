@@ -1,6 +1,6 @@
 This lesson introduces concepts and methods for applying design principles to a variety of screen-based media, beginning with a practical understanding of how text and graphics are rendered on screen. It’s full of great tools and references for creating pixel-perfect, typographically-excellent designs while improving your process and efficiency. 
 
-The lesson is divided into 3 main sections: Type, Image, and Workflow. The "Type" section explains text encoding and type rasterization, offering best practices for achieving stellar, nuanced typography on screen. The "Image" portion discusses file formats and resolution considerations to help you make the most effective use of digital imagery in your work. And finally, "Workflow" tale a practical approach to understanding design software and how to best collaborate and prototype your work, with lots of tools, tutorials, and advice.
+The lesson is divided into 3 main sections: Type, Image, and Workflow. The "Type" section explains text encoding and type rasterization, offering best practices for achieving stellar, nuanced typography on screen. The "Image" portion discusses file formats and resolution considerations to help you make the most effective use of digital imagery in your work. And finally, "Workflow" tale a practical approach to understanding design software and workflows, with lots of tools, tutorials, and advice on how to best realize, collaborate, and prototype your work.
 
 > **Contents**  
 > [Type](#type)  
@@ -155,4 +155,6 @@ Designers and developers often have very different knowledge bases and terminolo
 
 > <a href="http://www.invisionapp.com/" target="_blank">Invision</a>  
 > ![TOOL](https://github.com/sosolimited/Design-Handbook/blob/master/images/tag_tool.png)  
-> Invision is a powerful design prototyping tool for web and mobile interaction design. It’s a great way to walk through design flats with a client or collaborator and quickly mock up interactivity.  
+> Invision is a powerful design prototyping tool for web and mobile interaction design. It’s a great way to walk through design flats with a client or collaborator and quickly mock up interactivity. 
+
+ 
