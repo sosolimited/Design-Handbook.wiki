@@ -93,7 +93,7 @@ Gaining an understanding of the differences between image file types will help y
 With a vast sea of screens and devices that each have unique resolutions, ratios, and display capabilities, navigating the options of image file types, sizes, and settings can be tricky. Luckily, a lot of people have come up against these issues before and offer a huge knowledge base.
 
 ![resolution](http://sebastien-gabriel.com/designers-guide-to-dpi/images/retina-02.png)  
-Even though two phone screens are the same physical size when held in your hand, their different resolutions, or PPI (pixels per inch) require you to save different image files for each. The above diagram, created by <a href="http://sebastien-gabriel.com/designers-guide-to-dpi/" target="_blank">Sebastien Gabriel</a>, shows how assets created for older iPhones need to be saved at twice the resolution for retina screens, which have twice the PPI.  
+Even though two phone screens are the same physical size when held in your hand, they can have different screen resolutions, or PPI (pixels per inch). You must save different image files for devices that have different PPI in order for your graphics to render properly. The above diagram, created by <a href="http://sebastien-gabriel.com/designers-guide-to-dpi/" target="_blank">Sebastien Gabriel</a>, shows how assets created for older iPhones need to be saved at twice the resolution for retina screens, which have twice the PPI.  
 
 Both Apple and Android offer a range of devices, and each company has its own workflows and conventions for asset creation. The links below describe best practices for to creating and saving graphic assets so that your designs look great across devices.  
    
