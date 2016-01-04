@@ -107,6 +107,20 @@ This tutorial from Smashing Magazine takes you step-by-step through the process 
 
 # Workflow
 
+
+###Setup
+
+Setting up a digital design document in any software program starts with knowing the correct dimensions to use. Establish the complete range of anticipated outputs and devices before you begin to avoid duplicating work for both the designer and the developer. 
+
+Sometimes figuring out the dimensions of your design canvas is not so simple. Dealing with the multitude of device resolutions and ratios can require some careful planning. We refer to <a href="http://sebastien-gabriel.com/designers-guide-to-dpi/" target="_blank">Designer’s Guide to DPI</a>, listed above, for solid advice in navigating the many Android-capable device sizes.
+
+Even Apple devices are becoming more varied and complicated. In our first experience designing a web app interface for the iPad Pro at Soso, we referred to <a href="http://mydevice.io/devices/" target="_blank">mydevice.io</a> to determine the correct dimensions in which to design. Although the device's pixel resolution is 2732 x 2048, the device's CSS dimensions are 1024 x 1366. We set up our design canvas with the smaller CSS dimensions in order to provide the correct typography specs for web development (and exported images at 200% resolution so that they'd look clean and crisp on the retina screen.
+ 
+> <a href="http://mydevice.io/devices/" target="_blank">mydevice.io</a>  
+> ![REFERENCE](https://github.com/sosolimited/Design-Handbook/blob/master/images/tag_reference.png)  
+> This resource lists the CSS Device Independent Pixel values for common devices, like specific models of phones, and tablets. This value is independent of the resolution of the device. Use mydevice.io to determine the height and width when setting up a design document for easy transfer of the design specs for development.
+
+
 ###Software
 
 Most professional designers currently use Adobe creative software. The Creative Cloud, Adobe's monthly-rate subscription service, gives you access to over 30 desktop and mobile apps for creative work, from layout to video editing to sound engineering and more. Of the entire suite of software, the three core applications that are essential to modern design workflows are Photoshop, Illustrator, and InDesign. Here is a quick breakdown of their major uses:
