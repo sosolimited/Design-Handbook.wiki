@@ -114,7 +114,7 @@ Setting up a digital design document in any software program starts with determi
 
 Dealing with the multitude of device resolutions and ratios can require some careful planning. We refer to the <a href="http://sebastien-gabriel.com/designers-guide-to-dpi/" target="_blank">Designer’s Guide to DPI</a>, listed above, for solid advice in navigating the many Android-capable device sizes.
 
-Even Apple devices are becoming more varied and complex. During our first experience designing a web app interface for the iPad Pro at Soso, we referred to <a href="http://mydevice.io/devices/" target="_blank">mydevice.io</a> to determine the correct dimensions in which to design. Although the Pro's pixel resolution is 2732 x 2048, its CSS dimensions are 1024 x 1366. We set up our design canvas with the smaller CSS dimensions in order to provide the correct typography specs for web development (and exported images at 200% resolution so that they'd look crisp on the retina screen).
+Even Apple devices are becoming more varied and complex. During our first experience designing a web app interface for the iPad Pro at Soso, we referred to <a href="http://mydevice.io/devices/" target="_blank">mydevice.io</a> to determine the correct dimensions. Although the Pro's pixel resolution is 2732 x 2048, its CSS dimensions are 1024 x 1366. We set up our design canvas with the smaller CSS dimensions in order to provide the correct typography specs for web development (and exported images at 200% resolution so that they'd look crisp on the retina screen).
  
 > <a href="http://mydevice.io/devices/" target="_blank">mydevice.io</a>  
 > ![REFERENCE](https://github.com/sosolimited/Design-Handbook/blob/master/images/tag_reference.png)  
